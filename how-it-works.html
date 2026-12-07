@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BuildBOM – How it works</title>
+<meta name="description" content="How BuildBOM works: from Bill of Materials to materials on site in six protected steps.">
+<meta name="theme-color" content="#1B2150">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EEF0F5}
+a{color:#1B2150}a:hover{color:#8B1E2F}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1C1F33; background: #EEF0F5; min-height: 100vh">
+
+  <!-- ===== Header ===== -->
+  <header style="background: #1B2150; color: #FFFFFF">
+    <div style="max-width: 1500px; margin: 0 auto; padding: 10px 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+      <a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF; padding: 6px 8px; border-radius: 6px">
+        <svg width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="10" fill="#C9A23A"></rect><path d="M12 34V18l12-7 12 7v16" stroke="#1B2150" stroke-width="3.5" stroke-linejoin="round"></path><path d="M19 34v-9h10v9" stroke="#1B2150" stroke-width="3.5" stroke-linejoin="round"></path></svg>
+        <span style="font-family: Montserrat, sans-serif; font-weight: 800; font-size: 24px; letter-spacing: -0.3px">Build<span style="color: #C9A23A">BOM</span></span>
+      </a>
+      <form role="search" style="flex: 999 1 360px; display: flex; min-width: 0; height: 42px; border-radius: 8px; overflow: hidden; background: #FFFFFF">
+        <input type="search" aria-label="Search products" placeholder="Search cement, TMT bars, tiles, pipes…" style="flex: 1; min-width: 0; border: 0; padding: 0 14px; font: 400 15px Inter, sans-serif; color: #1C1F33; outline: none">
+        <button type="submit" aria-label="Search" style="width: 52px; border: 0; background: #C9A23A; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B2150" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg></button>
+      </form>
+      <div style="display: flex; align-items: center; gap: 4px; flex-wrap: wrap">
+        <a href="#" style="text-decoration: none; color: #FFFFFF; padding: 6px 10px; display: flex; flex-direction: column; line-height: 1.2"><span style="font-size: 12px; color: #C8CCE0">Hello, sign in</span><span style="font-size: 14px; font-weight: 700">Account &amp; KYC</span></a>
+        <a href="build-bom.html" style="text-decoration: none; color: #FFFFFF; padding: 6px 10px; font-size: 14px; font-weight: 700">BOM cart</a>
+      </div>
+    </div>
+  </header>
+
+  <main style="max-width: 1440px; margin: 0 auto; padding: 0 16px 48px; display: flex; flex-direction: column; gap: 24px">
+
+    <!-- ===== Hero ===== -->
+    <section style="padding: 48px 8px 8px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
+      <nav aria-label="Breadcrumb" style="font-size: 13px; color: #4A4F6A"><a href="index.html">Home</a> › How it works</nav>
+      <h1 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; color: #1B2150; max-width: 900px">From Bill of Materials to materials on site, in six protected steps</h1>
+      <p style="margin: 0; font-size: 18px; line-height: 1.5; color: #3A3F5C; max-width: 760px">No calling dealers one by one. Send one BOM, let verified suppliers compete, and pay safely. The supplier is paid only after the goods reach your site.</p>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 6px">
+        <span style="display: flex; align-items: center; gap: 6px; background: #FFFFFF; border: 1px solid #D5D9E8; border-radius: 20px; padding: 7px 14px; font-size: 14px; font-weight: 600; color: #1B2150"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1F7A5E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Free for customers</span>
+        <span style="display: flex; align-items: center; gap: 6px; background: #FFFFFF; border: 1px solid #D5D9E8; border-radius: 20px; padding: 7px 14px; font-size: 14px; font-weight: 600; color: #1B2150"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1F7A5E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>KYC‑verified suppliers only</span>
+        <span style="display: flex; align-items: center; gap: 6px; background: #FFFFFF; border: 1px solid #D5D9E8; border-radius: 20px; padding: 7px 14px; font-size: 14px; font-weight: 600; color: #1B2150"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1F7A5E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Pay only after you choose</span>
+        <span style="display: flex; align-items: center; gap: 6px; background: #FFFFFF; border: 1px solid #D5D9E8; border-radius: 20px; padding: 7px 14px; font-size: 14px; font-weight: 600; color: #1B2150"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1F7A5E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Money released on your delivery code</span>
+      </div>
+    </section>
+
+    <!-- ===== Flow diagram ===== -->
+    <section aria-label="The six steps" style="background: #FFFFFF; border-radius: 16px; padding: 24px 0 20px; display: flex; flex-direction: column; gap: 8px">
+      <div style="overflow-x: auto">
+        <div style="position: relative; width: 1308px; height: 700px; margin: 0 auto">
+
+          <!-- arrows: main journey -->
+          <svg role="img" aria-label="From Build your BOM to Reach verified suppliers" width="139" height="8" viewBox="0 0 139 8" preserveAspectRatio="none" style="position: absolute; left: 364px; top: 116px; width: 139px; height: 8px; overflow: visible; fill: none; stroke: #C9A23A; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-1" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#C9A23A" stroke="none" style="stroke: none; fill: #C9A23A; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 133 4" marker-end="url(#dc-arrow-head-filled-1)"></path></svg>
+          <svg role="img" aria-label="From Reach verified suppliers to Compare estimates" width="139" height="8" viewBox="0 0 139 8" preserveAspectRatio="none" style="position: absolute; left: 804px; top: 116px; width: 139px; height: 8px; overflow: visible; fill: none; stroke: #C9A23A; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-2" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#C9A23A" stroke="none" style="stroke: none; fill: #C9A23A; fill: context-stroke"></path></marker></defs><path d="M 0 4 L 133 4" marker-end="url(#dc-arrow-head-filled-2)"></path></svg>
+          <svg role="img" aria-label="From Compare estimates down to Pay the portal, once you confirm one" width="8" height="119" viewBox="0 0 8 119" preserveAspectRatio="none" style="position: absolute; left: 1090px; top: 200px; width: 8px; height: 119px; overflow: visible; fill: none; stroke: #C9A23A; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-3" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#C9A23A" stroke="none" style="stroke: none; fill: #C9A23A; fill: context-stroke"></path></marker></defs><path d="M 4 0 L 4 113" marker-end="url(#dc-arrow-head-filled-3)"></path></svg>
+          <svg role="img" aria-label="From Pay the portal to Track every stage" width="139" height="8" viewBox="0 0 139 8" preserveAspectRatio="none" style="position: absolute; left: 805px; top: 396px; width: 139px; height: 8px; overflow: visible; fill: none; stroke: #C9A23A; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-4" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#C9A23A" stroke="none" style="stroke: none; fill: #C9A23A; fill: context-stroke"></path></marker></defs><path d="M 139 4 L 6 4" marker-end="url(#dc-arrow-head-filled-4)"></path></svg>
+          <svg role="img" aria-label="From Track every stage to Share your code" width="139" height="8" viewBox="0 0 139 8" preserveAspectRatio="none" style="position: absolute; left: 365px; top: 396px; width: 139px; height: 8px; overflow: visible; fill: none; stroke: #C9A23A; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-5" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#C9A23A" stroke="none" style="stroke: none; fill: #C9A23A; fill: context-stroke"></path></marker></defs><path d="M 139 4 L 6 4" marker-end="url(#dc-arrow-head-filled-5)"></path></svg>
+
+          <!-- arrows: if needed (dashed) -->
+          <svg role="img" aria-label="From Pay the portal to Cancel before dispatch, if plans change" width="8" height="79" viewBox="0 0 8 79" preserveAspectRatio="none" style="position: absolute; left: 1090px; top: 480px; width: 8px; height: 79px; overflow: visible; fill: none; stroke: #8A8FA8; stroke-width: 2; stroke-dasharray: 6 6; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-6" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#8A8FA8" stroke="none" style="stroke: none; fill: #8A8FA8; fill: context-stroke"></path></marker></defs><path d="M 4 0 L 4 75" marker-end="url(#dc-arrow-head-filled-6)"></path></svg>
+          <svg role="img" aria-label="From Track every stage to Raise a dispute, if goods are damaged or short" width="8" height="79" viewBox="0 0 8 79" preserveAspectRatio="none" style="position: absolute; left: 650px; top: 480px; width: 8px; height: 79px; overflow: visible; fill: none; stroke: #8A8FA8; stroke-width: 2; stroke-dasharray: 6 6; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-7" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#8A8FA8" stroke="none" style="stroke: none; fill: #8A8FA8; fill: context-stroke"></path></marker></defs><path d="M 4 0 L 4 75" marker-end="url(#dc-arrow-head-filled-7)"></path></svg>
+          <svg role="img" aria-label="From Share your code to Rate and re-order" width="8" height="79" viewBox="0 0 8 79" preserveAspectRatio="none" style="position: absolute; left: 210px; top: 480px; width: 8px; height: 79px; overflow: visible; fill: none; stroke: #8A8FA8; stroke-width: 2; stroke-dasharray: 6 6; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-8" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#8A8FA8" stroke="none" style="stroke: none; fill: #8A8FA8; fill: context-stroke"></path></marker></defs><path d="M 4 0 L 4 75" marker-end="url(#dc-arrow-head-filled-8)"></path></svg>
+
+          <!-- cards: row 1 -->
+          <div style="position: absolute; left: 64px; top: 40px; width: 300px; height: 160px; box-sizing: border-box; padding: 20px; display: flex; align-items: flex-start; gap: 14px; background: #FFFFFF; border: 1px solid #E1E4EE; border-radius: 16px; box-shadow: 0 6px 18px rgba(27,33,80,0.08)"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true" style="flex: none"><circle cx="24" cy="24" r="24" fill="#1B2150"></circle><g transform="translate(12 12)" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"></rect><path d="M9 4V3h6v1M8.5 10h7M8.5 14h7M8.5 18h4"></path></g></svg><span style="font-size: 14px; line-height: 20px; color: #4A4F6A"><b style="font-size: 11px; letter-spacing: 1px; color: #8B1E2F">STEP 1</b><br><b style="font-size: 18px; line-height: 28px; color: #1B2150">Build your BOM</b><br>Search, filter and add products with quantities, or upload a BOQ.</span></div>
+
+          <div style="position: absolute; left: 504px; top: 40px; width: 300px; height: 160px; box-sizing: border-box; padding: 20px; display: flex; align-items: flex-start; gap: 14px; background: #FFFFFF; border: 1px solid #E1E4EE; border-radius: 16px; box-shadow: 0 6px 18px rgba(27,33,80,0.08)"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true" style="flex: none"><circle cx="24" cy="24" r="24" fill="#1B2150"></circle><g transform="translate(12 12)" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"></path></g></svg><span style="font-size: 14px; line-height: 20px; color: #4A4F6A"><b style="font-size: 11px; letter-spacing: 1px; color: #8B1E2F">STEP 2</b><br><b style="font-size: 18px; line-height: 28px; color: #1B2150">Reach verified suppliers</b><br>Your BOM goes to every KYC‑verified supplier who stocks it near you.</span></div>
+
+          <div style="position: absolute; left: 944px; top: 40px; width: 300px; height: 160px; box-sizing: border-box; padding: 20px; display: flex; align-items: flex-start; gap: 14px; background: #FFFFFF; border: 1px solid #E1E4EE; border-radius: 16px; box-shadow: 0 6px 18px rgba(27,33,80,0.08)"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true" style="flex: none"><circle cx="24" cy="24" r="24" fill="#1B2150"></circle><g transform="translate(12 12)" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 21h12M4 7h16"></path><path d="M4 7l-3 6a3 3 0 0 0 6 0zM20 7l-3 6a3 3 0 0 0 6 0z"></path></g></svg><span style="font-size: 14px; line-height: 20px; color: #4A4F6A"><b style="font-size: 11px; letter-spacing: 1px; color: #8B1E2F">STEP 3</b><br><b style="font-size: 18px; line-height: 28px; color: #1B2150">Compare estimates</b><br>See price, delivery date and rating side by side. Pick the best one.</span></div>
+
+          <!-- cards: row 2 -->
+          <div style="position: absolute; left: 944px; top: 320px; width: 300px; height: 160px; box-sizing: border-box; padding: 20px; display: flex; align-items: flex-start; gap: 14px; background: #1B2150; border: 2px solid #C9A23A; border-radius: 16px; box-shadow: 0 10px 24px rgba(27,33,80,0.25)"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true" style="flex: none"><circle cx="24" cy="24" r="24" fill="#C9A23A"></circle><g transform="translate(12 12)" stroke="#1B2150" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v7c0 5-3.5 8-8 9-4.5-1-8-4-8-9V5z"></path><rect x="8.5" y="11" width="7" height="5" rx="1"></rect><path d="M10 11V9a2 2 0 0 1 4 0v2"></path></g></svg><span style="font-size: 14px; line-height: 20px; color: #D6D9EA"><b style="font-size: 11px; letter-spacing: 1px; color: #C9A23A">STEP 4 · PROTECTED</b><br><b style="font-size: 18px; line-height: 28px; color: #FFFFFF">Pay the portal</b><br>UPI, card or net banking. BuildBOM holds the money, not the seller.</span></div>
+
+          <div style="position: absolute; left: 504px; top: 320px; width: 300px; height: 160px; box-sizing: border-box; padding: 20px; display: flex; align-items: flex-start; gap: 14px; background: #FFFFFF; border: 1px solid #E1E4EE; border-radius: 16px; box-shadow: 0 6px 18px rgba(27,33,80,0.08)"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true" style="flex: none"><circle cx="24" cy="24" r="24" fill="#1B2150"></circle><g transform="translate(12 12)" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="6" width="13" height="10" rx="1"></rect><path d="M14 9h4l4 4v3h-8"></path><circle cx="6" cy="18" r="2"></circle><circle cx="18" cy="18" r="2"></circle></g></svg><span style="font-size: 14px; line-height: 20px; color: #4A4F6A"><b style="font-size: 11px; letter-spacing: 1px; color: #8B1E2F">STEP 5</b><br><b style="font-size: 18px; line-height: 28px; color: #1B2150">Track every stage</b><br>Packed, dispatched, out for delivery: alerts on SMS, WhatsApp, app.</span></div>
+
+          <div style="position: absolute; left: 64px; top: 320px; width: 300px; height: 160px; box-sizing: border-box; padding: 20px; display: flex; align-items: flex-start; gap: 14px; background: #FFFFFF; border: 2px solid #C9A23A; border-radius: 16px; box-shadow: 0 6px 18px rgba(27,33,80,0.08)"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true" style="flex: none"><circle cx="24" cy="24" r="24" fill="#1B2150"></circle><g transform="translate(12 12)" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M7.5 8h.01M12 8h.01M16.5 8h.01M7.5 12h.01M12 12h.01M16.5 12h.01"></path><path d="M8 16.5l2.5 2 5-4.5"></path></g></svg><span style="font-size: 14px; line-height: 20px; color: #4A4F6A"><b style="font-size: 11px; letter-spacing: 1px; color: #8B1E2F">STEP 6</b><br><b style="font-size: 18px; line-height: 28px; color: #1B2150">Share your code</b><br>Check the goods, share your one‑time code. Only then is the supplier paid.</span></div>
+
+          <!-- cards: row 3 (if needed) -->
+          <div style="position: absolute; left: 64px; top: 560px; width: 300px; height: 96px; box-sizing: border-box; padding: 16px; display: flex; align-items: center; gap: 12px; background: #F6F7FB; border: 1px dashed #B8BDD3; border-radius: 14px"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true" style="flex: none"><circle cx="18" cy="18" r="18" fill="#E6E8F4"></circle><path d="M18 9l2.6 5.4 5.9.8-4.3 4.1 1 5.8L18 22.3l-5.2 2.8 1-5.8-4.3-4.1 5.9-.8z" stroke="#1B2150" stroke-width="1.8" stroke-linejoin="round"></path></svg><span style="font-size: 13px; line-height: 18px; color: #4A4F6A"><b style="font-size: 15px; line-height: 22px; color: #1B2150">Rate and re‑order</b><br>Review the supplier and reuse this BOM next time.</span></div>
+
+          <div style="position: absolute; left: 504px; top: 560px; width: 300px; height: 96px; box-sizing: border-box; padding: 16px; display: flex; align-items: center; gap: 12px; background: #F6F7FB; border: 1px dashed #B8BDD3; border-radius: 14px"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true" style="flex: none"><circle cx="18" cy="18" r="18" fill="#F4E3E6"></circle><path d="M18 10l9 15H9z" stroke="#8B1E2F" stroke-width="1.8" stroke-linejoin="round"></path><path d="M18 16v4M18 22.5v.5" stroke="#8B1E2F" stroke-width="1.8" stroke-linecap="round"></path></svg><span style="font-size: 13px; line-height: 18px; color: #4A4F6A"><b style="font-size: 15px; line-height: 22px; color: #1B2150">Raise a dispute</b><br>Damaged or short? Payout stays on hold until admin resolves it.</span></div>
+
+          <div style="position: absolute; left: 944px; top: 560px; width: 300px; height: 96px; box-sizing: border-box; padding: 16px; display: flex; align-items: center; gap: 12px; background: #F6F7FB; border: 1px dashed #B8BDD3; border-radius: 14px"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true" style="flex: none"><circle cx="18" cy="18" r="18" fill="#E6E8F4"></circle><path d="M11 18a7 7 0 1 0 2.2-5.1L11 15M11 10v5h5" stroke="#1B2150" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="font-size: 13px; line-height: 18px; color: #4A4F6A"><b style="font-size: 15px; line-height: 22px; color: #1B2150">Cancel before dispatch</b><br>Plans changed? Full refund to the same payment mode.</span></div>
+
+          <!-- arrow labels -->
+          <div style="position: absolute; left: 398px; top: 92px; width: 72px; text-align: center; font-size: 13px; line-height: 16px; font-weight: 600; color: #7A5E14">one BOM</div>
+          <div style="position: absolute; left: 822px; top: 92px; width: 104px; text-align: center; font-size: 13px; line-height: 16px; font-weight: 600; color: #7A5E14">estimates in</div>
+          <div style="position: absolute; left: 1106px; top: 252px; width: 124px; font-size: 13px; line-height: 16px; font-weight: 600; color: #7A5E14">you confirm one</div>
+          <div style="position: absolute; left: 816px; top: 372px; width: 116px; text-align: center; font-size: 13px; line-height: 16px; font-weight: 600; color: #7A5E14">PO to supplier</div>
+          <div style="position: absolute; left: 382px; top: 372px; width: 104px; text-align: center; font-size: 13px; line-height: 16px; font-weight: 600; color: #7A5E14">goods arrive</div>
+        </div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; font-size: 13px; color: #4A4F6A; padding: 0 16px">
+        <span style="display: flex; align-items: center; gap: 8px"><span style="width: 32px; height: 3px; background: #C9A23A; border-radius: 2px"></span>Main journey</span>
+        <span style="display: flex; align-items: center; gap: 8px"><span style="width: 32px; height: 0; border-top: 2px dashed #8A8FA8"></span>Only if needed</span>
+        <span style="display: flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #1B2150; border: 2px solid #C9A23A"></span>Your money is protected from here</span>
+      </div>
+    </section>
+
+    <!-- ===== Who does what ===== -->
+    <section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+      <div style="background: #FFFFFF; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+        <div style="display: flex; align-items: center; gap: 12px"><svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#E6E8F4"></circle><g transform="translate(12 12)" stroke="#1B2150" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"></path><circle cx="12" cy="6" r="4"></circle></g></svg><h2 style="margin: 0; font-size: 20px; color: #1B2150">You, the customer</h2></div>
+        <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.5; color: #3A3F5C"><li>Build one BOM for your site</li><li>Choose the estimate that suits you</li><li>Pay once, online</li><li>Share the code when goods arrive</li></ul>
+      </div>
+      <div style="background: #1B2150; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+        <div style="display: flex; align-items: center; gap: 12px"><svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="0" y="0" width="48" height="48" rx="12" fill="#C9A23A"></rect><path d="M12 34V18l12-7 12 7v16" stroke="#1B2150" stroke-width="3.5" stroke-linejoin="round"></path><path d="M19 34v-9h10v9" stroke="#1B2150" stroke-width="3.5" stroke-linejoin="round"></path></svg><h2 style="margin: 0; font-size: 20px; color: #FFFFFF">BuildBOM, in the middle</h2></div>
+        <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.5; color: #D6D9EA"><li>Verifies every supplier's PAN, Aadhaar and bank</li><li>Holds your payment and issues the Purchase Order</li><li>Watches every delivery stage</li><li>Pays the supplier only after your code</li></ul>
+      </div>
+      <div style="background: #FFFFFF; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+        <div style="display: flex; align-items: center; gap: 12px"><svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#F4EEF0"></circle><g transform="translate(12 12)" stroke="#8B1E2F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l2-5h14l2 5"></path><path d="M3 9h18v11H3z"></path><path d="M9 20v-6h6v6"></path></g></svg><h2 style="margin: 0; font-size: 20px; color: #1B2150">The verified supplier</h2></div>
+        <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.5; color: #3A3F5C"><li>Quotes on BOMs it can supply</li><li>Accepts the portal's PO</li><li>Updates each stage with proof</li><li>Enters your code to close delivery</li></ul>
+      </div>
+    </section>
+
+    <!-- ===== Comparison ===== -->
+    <section style="background: #FFFFFF; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+      <h2 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 26px; color: #1B2150">Why order construction materials here</h2>
+      <div style="overflow-x: auto">
+        <table style="width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px">
+          <thead>
+            <tr>
+              <th scope="col" style="text-align: left; padding: 12px; font-size: 13px; color: #4A4F6A; border-bottom: 2px solid #E1E4EE"></th>
+              <th scope="col" style="text-align: center; padding: 12px; font-size: 14px; color: #4A4F6A; border-bottom: 2px solid #E1E4EE; width: 220px">Calling dealers yourself</th>
+              <th scope="col" style="text-align: center; padding: 12px; font-size: 14px; color: #FFFFFF; background: #1B2150; border-radius: 10px 10px 0 0; width: 220px">With BuildBOM</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row" style="text-align: left; padding: 14px 12px; font-weight: 600; border-bottom: 1px solid #E1E4EE">Several quotes from one request</th><td style="text-align: center; border-bottom: 1px solid #E1E4EE"><svg role="img" aria-label="No" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8B1E2F" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></td><td style="text-align: center; background: #F3F4F9; border-bottom: 1px solid #E1E4EE"><svg role="img" aria-label="Yes" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F7A5E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></td></tr>
+            <tr><th scope="row" style="text-align: left; padding: 14px 12px; font-weight: 600; border-bottom: 1px solid #E1E4EE">Supplier identity and bank verified</th><td style="text-align: center; border-bottom: 1px solid #E1E4EE"><svg role="img" aria-label="No" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8B1E2F" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></td><td style="text-align: center; background: #F3F4F9; border-bottom: 1px solid #E1E4EE"><svg role="img" aria-label="Yes" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F7A5E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></td></tr>
+            <tr><th scope="row" style="text-align: left; padding: 14px 12px; font-weight: 600; border-bottom: 1px solid #E1E4EE">Money held until goods reach site</th><td style="text-align: center; border-bottom: 1px solid #E1E4EE"><svg role="img" aria-label="No" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8B1E2F" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></td><td style="text-align: center; background: #F3F4F9; border-bottom: 1px solid #E1E4EE"><svg role="img" aria-label="Yes" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F7A5E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></td></tr>
+            <tr><th scope="row" style="text-align: left; padding: 14px 12px; font-weight: 600; border-bottom: 1px solid #E1E4EE">Live delivery stages with alerts</th><td style="text-align: center; border-bottom: 1px solid #E1E4EE; font-size: 13px; color: #4A4F6A">Phone calls</td><td style="text-align: center; background: #F3F4F9; border-bottom: 1px solid #E1E4EE"><svg role="img" aria-label="Yes" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F7A5E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></td></tr>
+            <tr><th scope="row" style="text-align: left; padding: 14px 12px; font-weight: 600">PO, invoice and payment records in one place</th><td style="text-align: center; font-size: 13px; color: #4A4F6A">Paper slips</td><td style="text-align: center; background: #F3F4F9; border-radius: 0 0 10px 10px"><svg role="img" aria-label="Yes" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F7A5E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section style="background: #1B2150; border-radius: 16px; padding: 36px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <h2 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 28px; color: #FFFFFF">Ready to order for your site?</h2>
+        <p style="margin: 0; font-size: 16px; color: #D6D9EA">Start a BOM in minutes. Nothing is charged until you confirm an estimate.</p>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px">
+        <a href="build-bom.html" style="text-decoration: none; background: #C9A23A; color: #1B2150; font-weight: 800; font-size: 16px; padding: 14px 24px; border-radius: 8px">Start a BOM</a>
+        <a href="red-bricks.html" style="text-decoration: none; background: transparent; color: #FFFFFF; font-weight: 700; font-size: 16px; padding: 14px 24px; border-radius: 8px; border: 2px solid #FFFFFF">Browse materials</a>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

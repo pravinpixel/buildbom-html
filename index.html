@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BuildBOM customer portal home</title>
+<meta name="description" content="BuildBOM – buy construction materials online. Build a Bill of Materials and get estimates from KYC-verified suppliers near your site.">
+<meta name="theme-color" content="#1B2150">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EEF0F5}
+a{color:#1B2150}a:hover{color:#8B1E2F}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1C1F33; background: #EEF0F5; min-height: 100vh">
+
+  <!-- ===== Top header ===== -->
+  <header style="background: #1B2150; color: #FFFFFF">
+    <div style="max-width: 1500px; margin: 0 auto; padding: 10px 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+      <a href="#" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF; padding: 6px 8px; border-radius: 6px">
+        <svg width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="10" fill="#C9A23A"></rect><path d="M12 34V18l12-7 12 7v16" stroke="#1B2150" stroke-width="3.5" stroke-linejoin="round"></path><path d="M19 34v-9h10v9" stroke="#1B2150" stroke-width="3.5" stroke-linejoin="round"></path></svg>
+        <span style="display: flex; flex-direction: column; line-height: 1">
+          <span style="font-family: Montserrat, sans-serif; font-weight: 800; font-size: 24px; letter-spacing: -0.3px">Build<span style="color: #C9A23A">BOM</span></span>
+          <span style="font-size: 11px; color: #C8CCE0; margin-top: 4px">Construction materials marketplace</span>
+        </span>
+      </a>
+
+      <a href="#" style="display: flex; align-items: center; gap: 6px; text-decoration: none; color: #FFFFFF; padding: 6px 8px; border-radius: 6px">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg>
+        <span style="display: flex; flex-direction: column; line-height: 1.2">
+          <span style="font-size: 12px; color: #C8CCE0">Deliver to site</span>
+          <span style="font-size: 14px; font-weight: 700">Chennai 600044</span>
+        </span>
+      </a>
+
+      <form role="search" style="flex: 999 1 420px; display: flex; min-width: 0; height: 44px; border-radius: 8px; overflow: hidden; background: #FFFFFF">
+        <label for="cat" style="position: absolute; left: -9999px">Search category</label>
+        <select id="cat" style="border: 0; background: #E6E8F0; color: #1C1F33; font: 500 13px Inter, sans-serif; padding: 0 10px; border-right: 1px solid #C8CCE0">
+          <option>All categories</option>
+          <option>Cement &amp; concrete</option>
+          <option>Steel &amp; TMT</option>
+          <option>Tiles &amp; flooring</option>
+        </select>
+        <label for="q" style="position: absolute; left: -9999px">Search products</label>
+        <input id="q" type="search" placeholder="Search cement, TMT bars, tiles, pipes, brands…" style="flex: 1; min-width: 0; border: 0; padding: 0 14px; font: 400 15px Inter, sans-serif; color: #1C1F33; outline: none">
+        <button type="submit" aria-label="Search" style="width: 56px; border: 0; background: #C9A23A; display: flex; align-items: center; justify-content: center; cursor: pointer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B2150" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+        </button>
+      </form>
+
+      <div style="display: flex; align-items: center; gap: 4px; flex-wrap: wrap">
+        <a href="#" style="text-decoration: none; color: #FFFFFF; padding: 6px 10px; border-radius: 6px; font-size: 14px; font-weight: 700">EN</a>
+        <a href="#" style="text-decoration: none; color: #FFFFFF; padding: 6px 10px; border-radius: 6px; display: flex; flex-direction: column; line-height: 1.2">
+          <span style="font-size: 12px; color: #C8CCE0">Hello, sign in</span>
+          <span style="font-size: 14px; font-weight: 700">Account &amp; KYC</span>
+        </a>
+        <a href="#" style="text-decoration: none; color: #FFFFFF; padding: 6px 10px; border-radius: 6px; display: flex; flex-direction: column; line-height: 1.2">
+          <span style="font-size: 12px; color: #C8CCE0">My BOMs</span>
+          <span style="font-size: 14px; font-weight: 700">&amp; Estimates</span>
+        </a>
+        <a href="build-bom.html" style="text-decoration: none; color: #FFFFFF; padding: 6px 10px; border-radius: 6px; display: flex; align-items: center; gap: 8px">
+          <span style="position: relative; display: inline-flex">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"></rect><path d="M9 4V3h6v1"></path><path d="M8.5 10h7M8.5 14h7M8.5 18h4"></path></svg>
+            <span style="position: absolute; top: -6px; right: -8px; background: #C9A23A; color: #1B2150; font-size: 11px; font-weight: 800; border-radius: 10px; padding: 1px 6px">4</span>
+          </span>
+          <span style="font-size: 14px; font-weight: 700">BOM cart</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Category nav ===== -->
+  <nav aria-label="Categories" style="background: #262D63">
+    <div style="max-width: 1500px; margin: 0 auto; padding: 4px 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 2px">
+      <a href="#" style="display: flex; align-items: center; gap: 6px; text-decoration: none; color: #FFFFFF; font-size: 14px; font-weight: 700; padding: 8px 10px; border-radius: 4px">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>All
+      </a>
+      <a href="#" style="text-decoration: none; color: #FFFFFF; font-size: 14px; padding: 8px 10px; border-radius: 4px">Cement &amp; Concrete</a>
+      <a href="#" style="text-decoration: none; color: #FFFFFF; font-size: 14px; padding: 8px 10px; border-radius: 4px">Steel &amp; TMT</a>
+      <a href="red-bricks.html" style="text-decoration: none; color: #FFFFFF; font-size: 14px; padding: 8px 10px; border-radius: 4px">Bricks &amp; Blocks</a>
+      <a href="#" style="text-decoration: none; color: #FFFFFF; font-size: 14px; padding: 8px 10px; border-radius: 4px">Sand &amp; Aggregates</a>
+      <a href="#" style="text-decoration: none; color: #FFFFFF; font-size: 14px; padding: 8px 10px; border-radius: 4px">Tiles &amp; Flooring</a>
+      <a href="#" style="text-decoration: none; color: #FFFFFF; font-size: 14px; padding: 8px 10px; border-radius: 4px">Paints &amp; Waterproofing</a>
+      <a href="#" style="text-decoration: none; color: #FFFFFF; font-size: 14px; padding: 8px 10px; border-radius: 4px">Plumbing</a>
+      <a href="#" style="text-decoration: none; color: #FFFFFF; font-size: 14px; padding: 8px 10px; border-radius: 4px">Electrical</a>
+      <a href="#" style="text-decoration: none; color: #FFFFFF; font-size: 14px; padding: 8px 10px; border-radius: 4px">Sanitaryware</a>
+      <a href="#" style="text-decoration: none; color: #FFFFFF; font-size: 14px; padding: 8px 10px; border-radius: 4px">Tools &amp; Hardware</a>
+      <a href="how-it-works.html" style="margin-left: auto; text-decoration: none; color: #FFFFFF; font-size: 14px; font-weight: 700; padding: 8px 10px; border-radius: 4px; border: 1px solid #C9A23A">How it works</a>
+      <a href="#" style="text-decoration: none; color: #1B2150; background: #C9A23A; font-size: 14px; font-weight: 700; padding: 8px 14px; border-radius: 4px">Sell on BuildBOM</a>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <section aria-label="Featured" style="background: #DDE1EF">
+    <div style="max-width: 1500px; margin: 0 auto; padding: 40px 16px 140px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px; position: relative">
+      <button type="button" aria-label="Previous banner" style="position: absolute; left: 8px; top: 120px; width: 44px; height: 72px; border: 0; border-radius: 6px; background: rgba(255,255,255,0.6); cursor: pointer; display: flex; align-items: center; justify-content: center">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B2150" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
+      </button>
+      <button type="button" aria-label="Next banner" style="position: absolute; right: 8px; top: 120px; width: 44px; height: 72px; border: 0; border-radius: 6px; background: rgba(255,255,255,0.6); cursor: pointer; display: flex; align-items: center; justify-content: center">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B2150" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg>
+      </button>
+
+      <div style="flex: 1 1 480px; min-width: 0; padding-left: 56px; display: flex; flex-direction: column; gap: 18px">
+        <span style="align-self: flex-start; background: #1B2150; color: #C9A23A; font-size: 12px; font-weight: 700; letter-spacing: 1px; padding: 6px 12px; border-radius: 20px">FREE FOR CUSTOMERS</span>
+        <h1 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 46px; line-height: 1.1; color: #1B2150">Turn your cart into a Bill of Materials. Let verified suppliers compete.</h1>
+        <p style="margin: 0; font-size: 18px; line-height: 1.5; color: #3A3F5C; max-width: 620px">Build a BOM for your site, receive estimates from KYC‑verified suppliers, and pay safely. Your money is released to the supplier only after you share the delivery code.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px">
+          <a href="build-bom.html" style="text-decoration: none; background: #1B2150; color: #FFFFFF; font-weight: 700; font-size: 16px; padding: 14px 22px; border-radius: 8px">Start a BOM</a>
+          <a href="#" style="text-decoration: none; background: #FFFFFF; color: #1B2150; font-weight: 700; font-size: 16px; padding: 14px 22px; border-radius: 8px; border: 2px solid #1B2150">Upload BOQ (Excel / CSV)</a>
+        </div>
+      </div>
+
+      <div style="flex: 1 1 520px; min-width: 0; padding-right: 56px; display: flex; flex-wrap: wrap; gap: 14px; align-items: stretch">
+        <div style="flex: 1 1 150px; background: #FFFFFF; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+          <span style="width: 44px; height: 44px; border-radius: 50%; background: #1B2150; color: #C9A23A; font-weight: 800; display: flex; align-items: center; justify-content: center">1</span>
+          <span style="font-weight: 700; font-size: 16px; color: #1B2150">Build your BOM</span>
+          <span style="font-size: 14px; color: #4A4F6A; line-height: 1.45">Add products, quantities, site address and required‑by date.</span>
+        </div>
+        <div style="flex: 1 1 150px; background: #FFFFFF; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+          <span style="width: 44px; height: 44px; border-radius: 50%; background: #1B2150; color: #C9A23A; font-weight: 800; display: flex; align-items: center; justify-content: center">2</span>
+          <span style="font-weight: 700; font-size: 16px; color: #1B2150">Compare estimates</span>
+          <span style="font-size: 14px; color: #4A4F6A; line-height: 1.45">Side by side: lowest total, fastest delivery, best rated.</span>
+        </div>
+        <div style="flex: 1 1 150px; background: #1B2150; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+          <span style="width: 44px; height: 44px; border-radius: 50%; background: #C9A23A; color: #1B2150; font-weight: 800; display: flex; align-items: center; justify-content: center">3</span>
+          <span style="font-weight: 700; font-size: 16px; color: #FFFFFF">Pay safely</span>
+          <span style="font-size: 14px; color: #D6D9EA; line-height: 1.45">Held by the portal until your delivery code confirms receipt.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main style="max-width: 1500px; margin: -110px auto 0; padding: 0 16px 32px; position: relative; display: flex; flex-direction: column; gap: 20px">
+
+    <!-- ===== Card row (overlaps hero) ===== -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+
+      <section style="background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+        <h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #1C1F33">Structural essentials</h2>
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+          <a href="#" style="text-decoration: none; color: #1C1F33; display: flex; flex-direction: column; gap: 6px; font-size: 13px">
+            <span style="height: 100px; background: #EEF0F7; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10h24l3 6v24a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2V16z"></path><path d="M9 16h30M17 25h14M17 31h10"></path></svg></span>Cement</a>
+          <a href="#" style="text-decoration: none; color: #1C1F33; display: flex; flex-direction: column; gap: 6px; font-size: 13px">
+            <span style="height: 100px; background: #EEF0F7; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M8 34L34 8M14 40L40 14M20 44L44 20"></path><path d="M14 26l3 3M22 18l3 3M20 32l3 3M28 24l3 3"></path></svg></span>TMT steel bars</a>
+          <a href="#" style="text-decoration: none; color: #1C1F33; display: flex; flex-direction: column; gap: 6px; font-size: 13px">
+            <span style="height: 100px; background: #EEF0F7; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 38c6-10 12-18 20-18s14 8 20 18z"></path><circle cx="18" cy="31" r="1"></circle><circle cx="26" cy="28" r="1"></circle><circle cx="30" cy="34" r="1"></circle><circle cx="22" cy="35" r="1"></circle></svg></span>Sand &amp; M‑sand</a>
+          <a href="#" style="text-decoration: none; color: #1C1F33; display: flex; flex-direction: column; gap: 6px; font-size: 13px">
+            <span style="height: 100px; background: #EEF0F7; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="2" aria-hidden="true"><circle cx="14" cy="32" r="6"></circle><circle cx="28" cy="34" r="5"></circle><circle cx="36" cy="25" r="5"></circle><circle cx="22" cy="21" r="5"></circle></svg></span>Aggregates</a>
+        </div>
+        <a href="#" style="font-size: 13px; font-weight: 600">Shop structural materials</a>
+      </section>
+
+      <section style="background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+        <h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #1C1F33">Walls &amp; masonry</h2>
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+          <a href="red-bricks.html" style="text-decoration: none; color: #1C1F33; display: flex; flex-direction: column; gap: 6px; font-size: 13px">
+            <span style="height: 100px; background: #F4EEF0; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#8B1E2F" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="12" width="36" height="24" rx="1"></rect><path d="M6 20h36M6 28h36M18 12v8M30 12v8M12 20v8M24 20v8M36 20v8M18 28v8M30 28v8"></path></svg></span>Clay bricks</a>
+          <a href="#" style="text-decoration: none; color: #1C1F33; display: flex; flex-direction: column; gap: 6px; font-size: 13px">
+            <span style="height: 100px; background: #F4EEF0; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#8B1E2F" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M8 18l16-8 16 8v16l-16 8-16-8z"></path><path d="M8 18l16 8 16-8M24 26v16"></path></svg></span>AAC blocks</a>
+          <a href="#" style="text-decoration: none; color: #1C1F33; display: flex; flex-direction: column; gap: 6px; font-size: 13px">
+            <span style="height: 100px; background: #F4EEF0; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#8B1E2F" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M8 40h32M12 40V20h24v20M18 20v-6h12v6"></path></svg></span>Solid concrete blocks</a>
+          <a href="#" style="text-decoration: none; color: #1C1F33; display: flex; flex-direction: column; gap: 6px; font-size: 13px">
+            <span style="height: 100px; background: #F4EEF0; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#8B1E2F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16h28v20a6 6 0 0 1-6 6H16a6 6 0 0 1-6-6z"></path><path d="M10 16c0-6 28-6 28 0M24 22v8"></path></svg></span>Block adhesive &amp; mortar</a>
+        </div>
+        <a href="#" style="font-size: 13px; font-weight: 600">See all masonry</a>
+      </section>
+
+      <section style="background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+        <h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #1C1F33">Finishing touches</h2>
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+          <a href="#" style="text-decoration: none; color: #1C1F33; display: flex; flex-direction: column; gap: 6px; font-size: 13px">
+            <span style="height: 100px; background: #F6F1E3; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#7A5E14" stroke-width="2" aria-hidden="true"><rect x="8" y="8" width="14" height="14"></rect><rect x="26" y="8" width="14" height="14"></rect><rect x="8" y="26" width="14" height="14"></rect><rect x="26" y="26" width="14" height="14"></rect></svg></span>Floor &amp; wall tiles</a>
+          <a href="#" style="text-decoration: none; color: #1C1F33; display: flex; flex-direction: column; gap: 6px; font-size: 13px">
+            <span style="height: 100px; background: #F6F1E3; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#7A5E14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="24" height="12" rx="2"></rect><path d="M32 14h6v10H22v6"></path><rect x="19" y="30" width="6" height="12" rx="1"></rect></svg></span>Paints &amp; primers</a>
+          <a href="#" style="text-decoration: none; color: #1C1F33; display: flex; flex-direction: column; gap: 6px; font-size: 13px">
+            <span style="height: 100px; background: #F6F1E3; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#7A5E14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18h18a6 6 0 0 1 6 6v4M18 18v-6M13 12h10"></path><path d="M34 34v1M34 40v1"></path></svg></span>Sanitaryware &amp; CP fittings</a>
+          <a href="#" style="text-decoration: none; color: #1C1F33; display: flex; flex-direction: column; gap: 6px; font-size: 13px">
+            <span style="height: 100px; background: #F6F1E3; display: flex; align-items: center; justify-content: center"><svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#7A5E14" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M26 4L10 26h12l-2 18 16-22H24z"></path></svg></span>Wires &amp; switches</a>
+        </div>
+        <a href="#" style="font-size: 13px; font-weight: 600">Explore finishing materials</a>
+      </section>
+
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <section style="background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+          <h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #1C1F33">Sign in for site‑ready pricing</h2>
+          <a href="#" style="text-decoration: none; text-align: center; background: #C9A23A; color: #1B2150; font-weight: 700; font-size: 15px; padding: 12px; border-radius: 8px">Sign in securely</a>
+          <span style="font-size: 13px; color: #4A4F6A">New here? <a href="#" style="font-weight: 600">Register with phone &amp; email OTP</a></span>
+        </section>
+        <section style="background: #1B2150; color: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+          <h2 style="margin: 0; font-size: 18px; font-weight: 700; color: #FFFFFF">Are you a supplier?</h2>
+          <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #D6D9EA">Complete PAN, Aadhaar and bank KYC once, then receive matching BOMs from customers near you.</p>
+          <a href="#" style="align-self: flex-start; text-decoration: none; color: #1B2150; background: #FFFFFF; font-weight: 700; font-size: 14px; padding: 10px 16px; border-radius: 8px">Register as supplier</a>
+        </section>
+      </div>
+    </div>
+
+    <!-- ===== Trust strip ===== -->
+    <section aria-label="Why BuildBOM" style="background: #FFFFFF; padding: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+      <div style="display: flex; gap: 14px; align-items: flex-start">
+        <span style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #1B2150; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
+        <span style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700; color: #1B2150">KYC‑verified suppliers</span><span style="font-size: 14px; color: #4A4F6A; line-height: 1.4">PAN, Aadhaar and bank checked before any estimate.</span></span>
+      </div>
+      <div style="display: flex; gap: 14px; align-items: flex-start">
+        <span style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #1B2150; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7"></path><path d="M17 14l3 3-3 3"></path></svg></span>
+        <span style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700; color: #1B2150">Competing estimates</span><span style="font-size: 14px; color: #4A4F6A; line-height: 1.4">One BOM goes to every matching supplier near your site.</span></span>
+      </div>
+      <div style="display: flex; gap: 14px; align-items: flex-start">
+        <span style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #1B2150; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg></span>
+        <span style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700; color: #1B2150">Payment held safely</span><span style="font-size: 14px; color: #4A4F6A; line-height: 1.4">UPI, cards or net banking, paid to the portal, not the seller.</span></span>
+      </div>
+      <div style="display: flex; gap: 14px; align-items: flex-start">
+        <span style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #1B2150; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="12" height="10" rx="1"></rect><path d="M15 10h4l2 3v4h-6"></path><circle cx="7" cy="18" r="1.5"></circle><circle cx="18" cy="18" r="1.5"></circle></svg></span>
+        <span style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700; color: #1B2150">Delivery‑code release</span><span style="font-size: 14px; color: #4A4F6A; line-height: 1.4">Share your code only when goods reach the site.</span></span>
+      </div>
+    </section>
+
+    <!-- ===== Product row + suppliers around you ===== -->
+    <div style="display: flex; flex-direction: column; gap: 20px">
+    <section style="background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 16px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px">
+        <h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #1C1F33">Popular with builders near 600044</h2>
+        <a href="#" style="font-size: 14px; font-weight: 600">See more</a>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(max(200px, calc((100% - 80px) / 6)), 1fr)); gap: 16px">
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10h24l3 6v24a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2V16z"></path><path d="M9 16h30M17 25h14M17 31h10"></path></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">OPC 53 Grade Cement</a>
+          <span style="font-size: 13px; color: #4A4F6A">50 kg bag · IS 269</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Manufacturers &amp; dealers</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M8 34L34 8M14 40L40 14M20 44L44 20"></path><path d="M14 26l3 3M22 18l3 3M20 32l3 3M28 24l3 3"></path></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Fe 550D TMT Bars, 12 mm</a>
+          <span style="font-size: 13px; color: #4A4F6A">Priced per tonne · IS 1786</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Distributors</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #F4EEF0; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#8B1E2F" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M8 18l16-8 16 8v16l-16 8-16-8z"></path><path d="M8 18l16 8 16-8M24 26v16"></path></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">AAC Blocks 600 × 200 × 150 mm</a>
+          <span style="font-size: 13px; color: #4A4F6A">Priced per cubic metre</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Manufacturers</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 38c6-10 12-18 20-18s14 8 20 18z"></path><circle cx="18" cy="31" r="1"></circle><circle cx="26" cy="28" r="1"></circle><circle cx="30" cy="34" r="1"></circle><circle cx="22" cy="35" r="1"></circle></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">M‑Sand for concrete</a>
+          <span style="font-size: 13px; color: #4A4F6A">Priced per tonne · truck load</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Local suppliers</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #F6F1E3; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#7A5E14" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="14" height="14"></rect><rect x="26" y="8" width="14" height="14"></rect><rect x="8" y="26" width="14" height="14"></rect><rect x="26" y="26" width="14" height="14"></rect></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Vitrified Floor Tiles 600 × 600 mm</a>
+          <span style="font-size: 13px; color: #4A4F6A">Priced per box · matt finish</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Dealers &amp; retailers</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14h20a6 6 0 0 1 6 6v20"></path><path d="M8 22h16a2 2 0 0 1 2 2v16"></path><path d="M8 12v12M24 40h12"></path></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">CPVC Pipes &amp; Fittings, 1 inch</a>
+          <span style="font-size: 13px; color: #4A4F6A">Priced per 3 m length</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Distributors</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10h24l3 6v24a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2V16z"></path><path d="M9 16h30M17 25h14M17 31h10"></path></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">PPC Cement</a>
+          <span style="font-size: 13px; color: #4A4F6A">50 kg bag · IS 1489</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Manufacturers &amp; dealers</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 34L34 8M14 40L40 14M20 44L44 20"></path><path d="M14 26l3 3M22 18l3 3M20 32l3 3M28 24l3 3"></path></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Fe 500D TMT Bars, 8 mm</a>
+          <span style="font-size: 13px; color: #4A4F6A">Priced per tonne · IS 1786</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Distributors</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #F4EEF0; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#8B1E2F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="12" width="36" height="24" rx="1"></rect><path d="M6 20h36M6 28h36M18 12v8M30 12v8M12 20v8M24 20v8M36 20v8M18 28v8M30 28v8"></path></svg></div>
+          <a href="red-bricks.html" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Wire‑cut Red Clay Bricks</a>
+          <span style="font-size: 13px; color: #4A4F6A">Priced per 1,000 nos</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Local kilns</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="32" r="6"></circle><circle cx="28" cy="34" r="5"></circle><circle cx="36" cy="25" r="5"></circle><circle cx="22" cy="21" r="5"></circle></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">20 mm Coarse Aggregate (Jelly)</a>
+          <span style="font-size: 13px; color: #4A4F6A">Priced per tonne · truck load</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Quarries &amp; local suppliers</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="24" rx="16" ry="10"></ellipse><ellipse cx="24" cy="24" rx="10" ry="5"></ellipse><path d="M40 24c0 6-6 10-12 12"></path></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Binding Wire, 18 gauge</a>
+          <span style="font-size: 13px; color: #4A4F6A">Priced per kg</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Distributors</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #F6F1E3; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#7A5E14" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="24" height="12" rx="2"></rect><path d="M32 14h6v10H22v6"></path><rect x="19" y="30" width="6" height="12" rx="1"></rect></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Interior Emulsion Paint</a>
+          <span style="font-size: 13px; color: #4A4F6A">20 L bucket</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Dealers &amp; retailers</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #F6F1E3; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#7A5E14" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10h24l3 6v24a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2V16z"></path><path d="M9 16h30M17 25h14M17 31h10"></path></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">White Cement Wall Putty</a>
+          <span style="font-size: 13px; color: #4A4F6A">40 kg bag</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Manufacturers &amp; dealers</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #F6F1E3; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#7A5E14" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16h28v20a6 6 0 0 1-6 6H16a6 6 0 0 1-6-6z"></path><path d="M10 16c0-6 28-6 28 0M24 22v8"></path></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Liquid Waterproofing Compound</a>
+          <span style="font-size: 13px; color: #4A4F6A">20 L can</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Dealers</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #F6F1E3; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#7A5E14" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14"></rect><rect x="26" y="8" width="14" height="14"></rect><rect x="8" y="26" width="14" height="14"></rect><rect x="26" y="26" width="14" height="14"></rect></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Ceramic Wall Tiles 300 × 450 mm</a>
+          <span style="font-size: 13px; color: #4A4F6A">Priced per box · glossy</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Dealers &amp; retailers</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #F6F1E3; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#7A5E14" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10h14v12H12z"></path><path d="M8 22h30a0 0 0 0 1 0 0c0 8-6 12-12 12h-4l2 6H14l2-7c-5-2-8-6-8-11z"></path></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Wall‑hung Western Closet</a>
+          <span style="font-size: 13px; color: #4A4F6A">Priced per piece</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Dealers</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #F6F1E3; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#7A5E14" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M26 4L10 26h12l-2 18 16-22H24z"></path></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">FR PVC Copper Wire, 1.5 sq mm</a>
+          <span style="font-size: 13px; color: #4A4F6A">Priced per 90 m coil</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Distributors</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #F6F1E3; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="80" height="80" viewBox="0 0 48 48" fill="none" stroke="#7A5E14" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="10" width="28" height="28" rx="4"></rect><rect x="19" y="16" width="10" height="16" rx="2"></rect><path d="M24 19v4"></path></svg></div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Modular Switches, 6 A</a>
+          <span style="font-size: 13px; color: #4A4F6A">Priced per piece</span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">Dealers &amp; retailers</span>
+          <button type="button" style="margin-top: auto; border: 0; background: #C9A23A; color: #1B2150; font: 700 14px Inter, sans-serif; padding: 10px; border-radius: 20px; cursor: pointer">Add to BOM</button>
+        </article>
+      </div>
+    </section>
+    <section aria-label="Suppliers around you" style="background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 16px">
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px">
+        <h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #1C1F33">Suppliers around you</h2>
+        <span style="display: flex; align-items: center; gap: 6px; background: #EEF0F7; border-radius: 16px; padding: 5px 12px; font-size: 13px; color: #1C1F33">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8B1E2F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg>
+          <span><span style="font-weight: 700">Chrompet, Chennai 600044</span> · within 10 km</span>
+          <a href="#" style="font-weight: 600">Change</a>
+        </span>
+        <a href="#" style="font-size: 14px; font-weight: 600">See all on map</a>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(max(200px, calc((100% - 80px) / 6)), 1fr)); gap: 16px">
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center; position: relative">
+            <span aria-hidden="true" style="width: 84px; height: 84px; border-radius: 16px; background: #1B2150; color: #C9A23A; font: 800 28px Montserrat, sans-serif; display: flex; align-items: center; justify-content: center">SB</span>
+            <span style="position: absolute; top: 8px; left: 8px; font-size: 12px; font-weight: 700; color: #1B2150; background: #FFFFFF; padding: 3px 8px; border-radius: 4px">1.2 km</span>
+          </div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Sri Balaji Building Materials</a>
+          <span style="font-size: 13px; color: #4A4F6A">Cement, TMT, aggregates</span>
+          <span style="display: flex; align-items: center; gap: 5px; font-size: 13px"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="#C9A23A"></path></svg><span style="font-weight: 700; color: #1C1F33">4.7</span><span style="color: #4A4F6A">(212 reviews)</span></span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">KYC verified</span>
+          <a href="#" style="margin-top: auto; text-align: center; text-decoration: none; background: #C9A23A; color: #1B2150; font-weight: 700; font-size: 14px; padding: 10px; border-radius: 20px">View info</a>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center; position: relative">
+            <span aria-hidden="true" style="width: 84px; height: 84px; border-radius: 16px; background: #8B1E2F; color: #FFFFFF; font: 800 28px Montserrat, sans-serif; display: flex; align-items: center; justify-content: center">AS</span>
+            <span style="position: absolute; top: 8px; left: 8px; font-size: 12px; font-weight: 700; color: #1B2150; background: #FFFFFF; padding: 3px 8px; border-radius: 4px">2.4 km</span>
+          </div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Annai Steel Traders</a>
+          <span style="font-size: 13px; color: #4A4F6A">TMT bars, binding wire</span>
+          <span style="display: flex; align-items: center; gap: 5px; font-size: 13px"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="#C9A23A"></path></svg><span style="font-weight: 700; color: #1C1F33">4.5</span><span style="color: #4A4F6A">(96 reviews)</span></span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">KYC verified</span>
+          <a href="#" style="margin-top: auto; text-align: center; text-decoration: none; background: #C9A23A; color: #1B2150; font-weight: 700; font-size: 14px; padding: 10px; border-radius: 20px">View info</a>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center; position: relative">
+            <span aria-hidden="true" style="width: 84px; height: 84px; border-radius: 16px; background: #C9A23A; color: #1B2150; font: 800 28px Montserrat, sans-serif; display: flex; align-items: center; justify-content: center">CT</span>
+            <span style="position: absolute; top: 8px; left: 8px; font-size: 12px; font-weight: 700; color: #1B2150; background: #FFFFFF; padding: 3px 8px; border-radius: 4px">3.1 km</span>
+          </div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Chrompet Tiles &amp; Sanitary</a>
+          <span style="font-size: 13px; color: #4A4F6A">Tiles, sanitaryware, CP fittings</span>
+          <span style="display: flex; align-items: center; gap: 5px; font-size: 13px"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="#C9A23A"></path></svg><span style="font-weight: 700; color: #1C1F33">4.4</span><span style="color: #4A4F6A">(158 reviews)</span></span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">KYC verified</span>
+          <a href="#" style="margin-top: auto; text-align: center; text-decoration: none; background: #C9A23A; color: #1B2150; font-weight: 700; font-size: 14px; padding: 10px; border-radius: 20px">View info</a>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center; position: relative">
+            <span aria-hidden="true" style="width: 84px; height: 84px; border-radius: 16px; background: #2E6B5E; color: #FFFFFF; font: 800 28px Montserrat, sans-serif; display: flex; align-items: center; justify-content: center">KS</span>
+            <span style="position: absolute; top: 8px; left: 8px; font-size: 12px; font-weight: 700; color: #1B2150; background: #FFFFFF; padding: 3px 8px; border-radius: 4px">4.8 km</span>
+          </div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Kaveri Sand &amp; Aggregates</a>
+          <span style="font-size: 13px; color: #4A4F6A">M‑sand, 20 mm jelly, gravel</span>
+          <span style="display: flex; align-items: center; gap: 5px; font-size: 13px"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="#C9A23A"></path></svg><span style="font-weight: 700; color: #1C1F33">4.3</span><span style="color: #4A4F6A">(74 reviews)</span></span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">KYC verified</span>
+          <a href="#" style="margin-top: auto; text-align: center; text-decoration: none; background: #C9A23A; color: #1B2150; font-weight: 700; font-size: 14px; padding: 10px; border-radius: 20px">View info</a>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center; position: relative">
+            <span aria-hidden="true" style="width: 84px; height: 84px; border-radius: 16px; background: #4A5490; color: #FFFFFF; font: 800 28px Montserrat, sans-serif; display: flex; align-items: center; justify-content: center">VH</span>
+            <span style="position: absolute; top: 8px; left: 8px; font-size: 12px; font-weight: 700; color: #1B2150; background: #FFFFFF; padding: 3px 8px; border-radius: 4px">6.5 km</span>
+          </div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Vetri Hardware &amp; Electricals</a>
+          <span style="font-size: 13px; color: #4A4F6A">Pipes, wires, switches, tools</span>
+          <span style="display: flex; align-items: center; gap: 5px; font-size: 13px"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="#C9A23A"></path></svg><span style="font-weight: 700; color: #1C1F33">4.6</span><span style="color: #4A4F6A">(131 reviews)</span></span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">KYC verified</span>
+          <a href="#" style="margin-top: auto; text-align: center; text-decoration: none; background: #C9A23A; color: #1B2150; font-weight: 700; font-size: 14px; padding: 10px; border-radius: 20px">View info</a>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center; position: relative">
+            <span aria-hidden="true" style="width: 84px; height: 84px; border-radius: 16px; background: #6B2E5E; color: #FFFFFF; font: 800 28px Montserrat, sans-serif; display: flex; align-items: center; justify-content: center">SP</span>
+            <span style="position: absolute; top: 8px; left: 8px; font-size: 12px; font-weight: 700; color: #1B2150; background: #FFFFFF; padding: 3px 8px; border-radius: 4px">7.2 km</span>
+          </div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Sakthi Paints &amp; Waterproofing</a>
+          <span style="font-size: 13px; color: #4A4F6A">Paints, primers, waterproofing</span>
+          <span style="display: flex; align-items: center; gap: 5px; font-size: 13px"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="#C9A23A"></path></svg><span style="font-weight: 700; color: #1C1F33">4.2</span><span style="color: #4A4F6A">(63 reviews)</span></span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">KYC verified</span>
+          <a href="#" style="margin-top: auto; text-align: center; text-decoration: none; background: #C9A23A; color: #1B2150; font-weight: 700; font-size: 14px; padding: 10px; border-radius: 20px">View info</a>
+        </article>
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center; position: relative">
+            <span aria-hidden="true" style="width: 84px; height: 84px; border-radius: 16px; background: #1B2150; color: #FFFFFF; font: 800 28px Montserrat, sans-serif; display: flex; align-items: center; justify-content: center">MC</span>
+            <span style="position: absolute; top: 8px; left: 8px; font-size: 12px; font-weight: 700; color: #1B2150; background: #FFFFFF; padding: 3px 8px; border-radius: 4px">7.9 km</span>
+          </div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Murugan Cement Agencies</a>
+          <span style="font-size: 13px; color: #4A4F6A">Cement, wall putty</span>
+          <span style="display: flex; align-items: center; gap: 5px; font-size: 13px"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="#C9A23A"></path></svg><span style="font-weight: 700; color: #1C1F33">4.5</span><span style="color: #4A4F6A">(88 reviews)</span></span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">KYC verified</span>
+          <a href="#" style="margin-top: auto; text-align: center; text-decoration: none; background: #C9A23A; color: #1B2150; font-weight: 700; font-size: 14px; padding: 10px; border-radius: 20px">View info</a>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center; position: relative">
+            <span aria-hidden="true" style="width: 84px; height: 84px; border-radius: 16px; background: #8B1E2F; color: #FFFFFF; font: 800 28px Montserrat, sans-serif; display: flex; align-items: center; justify-content: center">LB</span>
+            <span style="position: absolute; top: 8px; left: 8px; font-size: 12px; font-weight: 700; color: #1B2150; background: #FFFFFF; padding: 3px 8px; border-radius: 4px">8.4 km</span>
+          </div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Lakshmi Bricks &amp; Blocks</a>
+          <span style="font-size: 13px; color: #4A4F6A">Clay bricks, AAC, solid blocks</span>
+          <span style="display: flex; align-items: center; gap: 5px; font-size: 13px"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="#C9A23A"></path></svg><span style="font-weight: 700; color: #1C1F33">4.3</span><span style="color: #4A4F6A">(57 reviews)</span></span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">KYC verified</span>
+          <a href="#" style="margin-top: auto; text-align: center; text-decoration: none; background: #C9A23A; color: #1B2150; font-weight: 700; font-size: 14px; padding: 10px; border-radius: 20px">View info</a>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center; position: relative">
+            <span aria-hidden="true" style="width: 84px; height: 84px; border-radius: 16px; background: #2E6B5E; color: #FFFFFF; font: 800 28px Montserrat, sans-serif; display: flex; align-items: center; justify-content: center">TP</span>
+            <span style="position: absolute; top: 8px; left: 8px; font-size: 12px; font-weight: 700; color: #1B2150; background: #FFFFFF; padding: 3px 8px; border-radius: 4px">8.8 km</span>
+          </div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Tambaram Pipes &amp; Plumbing</a>
+          <span style="font-size: 13px; color: #4A4F6A">CPVC, PVC pipes, fittings</span>
+          <span style="display: flex; align-items: center; gap: 5px; font-size: 13px"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="#C9A23A"></path></svg><span style="font-weight: 700; color: #1C1F33">4.4</span><span style="color: #4A4F6A">(102 reviews)</span></span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">KYC verified</span>
+          <a href="#" style="margin-top: auto; text-align: center; text-decoration: none; background: #C9A23A; color: #1B2150; font-weight: 700; font-size: 14px; padding: 10px; border-radius: 20px">View info</a>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center; position: relative">
+            <span aria-hidden="true" style="width: 84px; height: 84px; border-radius: 16px; background: #C9A23A; color: #1B2150; font: 800 28px Montserrat, sans-serif; display: flex; align-items: center; justify-content: center">SG</span>
+            <span style="position: absolute; top: 8px; left: 8px; font-size: 12px; font-weight: 700; color: #1B2150; background: #FFFFFF; padding: 3px 8px; border-radius: 4px">9.1 km</span>
+          </div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Selva Granite &amp; Marble</a>
+          <span style="font-size: 13px; color: #4A4F6A">Granite, marble, kota stone</span>
+          <span style="display: flex; align-items: center; gap: 5px; font-size: 13px"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="#C9A23A"></path></svg><span style="font-weight: 700; color: #1C1F33">4.1</span><span style="color: #4A4F6A">(45 reviews)</span></span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">KYC verified</span>
+          <a href="#" style="margin-top: auto; text-align: center; text-decoration: none; background: #C9A23A; color: #1B2150; font-weight: 700; font-size: 14px; padding: 10px; border-radius: 20px">View info</a>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center; position: relative">
+            <span aria-hidden="true" style="width: 84px; height: 84px; border-radius: 16px; background: #4A5490; color: #FFFFFF; font: 800 28px Montserrat, sans-serif; display: flex; align-items: center; justify-content: center">OE</span>
+            <span style="position: absolute; top: 8px; left: 8px; font-size: 12px; font-weight: 700; color: #1B2150; background: #FFFFFF; padding: 3px 8px; border-radius: 4px">9.4 km</span>
+          </div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Om Sakthi Electricals</a>
+          <span style="font-size: 13px; color: #4A4F6A">Wires, switches, lighting</span>
+          <span style="display: flex; align-items: center; gap: 5px; font-size: 13px"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="#C9A23A"></path></svg><span style="font-weight: 700; color: #1C1F33">4.5</span><span style="color: #4A4F6A">(77 reviews)</span></span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">KYC verified</span>
+          <a href="#" style="margin-top: auto; text-align: center; text-decoration: none; background: #C9A23A; color: #1B2150; font-weight: 700; font-size: 14px; padding: 10px; border-radius: 20px">View info</a>
+        </article>
+
+        <article style="border: 1px solid #E1E4EE; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+          <div style="height: 150px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center; position: relative">
+            <span aria-hidden="true" style="width: 84px; height: 84px; border-radius: 16px; background: #6B2E5E; color: #FFFFFF; font: 800 28px Montserrat, sans-serif; display: flex; align-items: center; justify-content: center">PT</span>
+            <span style="position: absolute; top: 8px; left: 8px; font-size: 12px; font-weight: 700; color: #1B2150; background: #FFFFFF; padding: 3px 8px; border-radius: 4px">9.8 km</span>
+          </div>
+          <a href="#" style="text-decoration: none; color: #1C1F33; font-weight: 600; font-size: 15px; line-height: 1.35">Pallavaram Timber Depot</a>
+          <span style="font-size: 13px; color: #4A4F6A">Plywood, doors, timber</span>
+          <span style="display: flex; align-items: center; gap: 5px; font-size: 13px"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="#C9A23A"></path></svg><span style="font-weight: 700; color: #1C1F33">4.2</span><span style="color: #4A4F6A">(69 reviews)</span></span>
+          <span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1B2150; background: #E6E8F4; padding: 3px 8px; border-radius: 4px">KYC verified</span>
+          <a href="#" style="margin-top: auto; text-align: center; text-decoration: none; background: #C9A23A; color: #1B2150; font-weight: 700; font-size: 14px; padding: 10px; border-radius: 20px">View info</a>
+        </article>
+      </div>
+    </section>
+    </div>
+
+    <!-- ===== Bundle + estimate preview ===== -->
+    <div style="display: flex; flex-wrap: wrap; gap: 20px">
+      <section style="flex: 999 1 560px; min-width: 0; background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 16px">
+        <h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #1C1F33">Frequently added together for an RCC slab</h2>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+          <span style="flex: 1 1 120px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; font-size: 13px; font-weight: 600"><span style="width: 100%; height: 96px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10h24l3 6v24a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2V16z"></path><path d="M9 16h30M17 25h14M17 31h10"></path></svg></span>OPC 53 cement</span>
+          <span aria-hidden="true" style="font-size: 24px; font-weight: 700; color: #8A8FA8">+</span>
+          <span style="flex: 1 1 120px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; font-size: 13px; font-weight: 600"><span style="width: 100%; height: 96px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 38c6-10 12-18 20-18s14 8 20 18z"></path></svg></span>M‑Sand</span>
+          <span aria-hidden="true" style="font-size: 24px; font-weight: 700; color: #8A8FA8">+</span>
+          <span style="flex: 1 1 120px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; font-size: 13px; font-weight: 600"><span style="width: 100%; height: 96px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="2" aria-hidden="true"><circle cx="14" cy="32" r="6"></circle><circle cx="28" cy="34" r="5"></circle><circle cx="36" cy="25" r="5"></circle><circle cx="22" cy="21" r="5"></circle></svg></span>20 mm aggregate</span>
+          <span aria-hidden="true" style="font-size: 24px; font-weight: 700; color: #8A8FA8">+</span>
+          <span style="flex: 1 1 120px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; font-size: 13px; font-weight: 600"><span style="width: 100%; height: 96px; background: #EEF0F7; border-radius: 8px; display: flex; align-items: center; justify-content: center"><svg width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M8 34L34 8M14 40L40 14M20 44L44 20"></path></svg></span>Fe 550D TMT</span>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+          <button type="button" style="border: 0; background: #1B2150; color: #FFFFFF; font: 700 15px Inter, sans-serif; padding: 12px 20px; border-radius: 8px; cursor: pointer">Add all 4 to my BOM</button>
+          <span style="font-size: 13px; color: #4A4F6A">Quantities are set by you in the BOM builder.</span>
+        </div>
+      </section>
+
+      <section style="flex: 1 1 380px; min-width: 0; background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+          <h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #1C1F33">Your BOM inbox</h2>
+          <span style="font-size: 12px; font-weight: 700; color: #FFFFFF; background: #8B1E2F; padding: 3px 9px; border-radius: 12px">New estimates</span>
+        </div>
+        <div style="border: 1px solid #E1E4EE; border-radius: 8px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+          <span style="font-weight: 700; color: #1B2150">[Project name] · Ground floor slab</span>
+          <span style="font-size: 13px; color: #4A4F6A">4 lines · required by [date] · site: Chrompet</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px">
+            <span style="font-size: 12px; font-weight: 600; background: #F6F1E3; color: #5E4810; padding: 3px 8px; border-radius: 4px">Lowest total</span>
+            <span style="font-size: 12px; font-weight: 600; background: #E6E8F4; color: #1B2150; padding: 3px 8px; border-radius: 4px">Fastest delivery</span>
+            <span style="font-size: 12px; font-weight: 600; background: #F4EEF0; color: #8B1E2F; padding: 3px 8px; border-radius: 4px">Best rated</span>
+          </div>
+        </div>
+        <a href="#" style="align-self: flex-start; text-decoration: none; background: #C9A23A; color: #1B2150; font-weight: 700; font-size: 14px; padding: 10px 16px; border-radius: 8px">Compare estimates</a>
+      </section>
+    </div>
+
+    <!-- ===== Brands ===== -->
+    <section style="background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+      <h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #1C1F33">Featured brands</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px">
+        <a href="#" style="height: 72px; border: 1px dashed #B8BDD3; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; color: #6A6F88; font-size: 13px; font-weight: 600">[Cement brand]</a>
+        <a href="#" style="height: 72px; border: 1px dashed #B8BDD3; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; color: #6A6F88; font-size: 13px; font-weight: 600">[Steel brand]</a>
+        <a href="#" style="height: 72px; border: 1px dashed #B8BDD3; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; color: #6A6F88; font-size: 13px; font-weight: 600">[Tile brand]</a>
+        <a href="#" style="height: 72px; border: 1px dashed #B8BDD3; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; color: #6A6F88; font-size: 13px; font-weight: 600">[Paint brand]</a>
+        <a href="#" style="height: 72px; border: 1px dashed #B8BDD3; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; color: #6A6F88; font-size: 13px; font-weight: 600">[Pipe brand]</a>
+        <a href="#" style="height: 72px; border: 1px dashed #B8BDD3; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; color: #6A6F88; font-size: 13px; font-weight: 600">[Electrical brand]</a>
+      </div>
+    </section>
+
+    <!-- ===== Mobile apps ===== -->
+    <section aria-label="Get the mobile app" style="background: #1B2150; color: #FFFFFF; border-radius: 16px; padding: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 36px; overflow: hidden">
+      <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <span style="align-self: flex-start; background: #C9A23A; color: #1B2150; font-size: 12px; font-weight: 800; letter-spacing: 1px; padding: 5px 12px; border-radius: 14px">CUSTOMER APP · ANDROID &amp; iOS</span>
+        <h2 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.15; color: #FFFFFF">Order materials from the site, not the office</h2>
+        <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #D6D9EA; max-width: 640px">Everything on the website, in your pocket, plus features made for the site.</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px 24px">
+          <div style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #2E3670; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"></rect><circle cx="12" cy="13" r="3.5"></circle><path d="M8 6l1.5-2h5L16 6"></path></svg></span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 15px">Photo to BOM</span><span style="font-size: 13.5px; color: #C8CCE0; line-height: 1.4">Snap a handwritten list; it becomes BOM lines.</span></span></div>
+          <div style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #2E3670; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path></svg></span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 15px">Voice and barcode search</span><span style="font-size: 13.5px; color: #C8CCE0; line-height: 1.4">Say "53 grade cement" or scan a bag.</span></span></div>
+          <div style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #2E3670; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.7 21a2 2 0 0 1-3.4 0"></path></svg></span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 15px">Instant estimate alerts</span><span style="font-size: 13.5px; color: #C8CCE0; line-height: 1.4">Push, SMS and WhatsApp the moment a supplier quotes.</span></span></div>
+          <div style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #2E3670; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20M6 15h4"></path></svg></span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 15px">One‑tap UPI payment</span><span style="font-size: 13.5px; color: #C8CCE0; line-height: 1.4">Pay through your UPI app; money held by BuildBOM.</span></span></div>
+          <div style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #2E3670; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="6" width="13" height="10" rx="1"></rect><path d="M14 9h4l4 4v3h-8"></path><circle cx="6" cy="18" r="2"></circle><circle cx="18" cy="18" r="2"></circle></svg></span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 15px">Live delivery tracking</span><span style="font-size: 13.5px; color: #C8CCE0; line-height: 1.4">Packed, dispatched, out for delivery: every stage.</span></span></div>
+          <div style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; width: 40px; height: 40px; border-radius: 10px; background: #2E3670; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 15px">Delivery code on lock screen</span><span style="font-size: 13.5px; color: #C8CCE0; line-height: 1.4">Share it with the driver without opening the app.</span></span></div>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 4px">
+          <a href="#" style="display: flex; align-items: center; gap: 10px; text-decoration: none; background: #FFFFFF; color: #1B2150; padding: 10px 18px; border-radius: 10px">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1B2150" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l13 9-13 9z"></path></svg>
+            <span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-size: 11px; font-weight: 600">GET IT ON</span><span style="font-size: 17px; font-weight: 800">Google Play</span></span>
+          </a>
+          <a href="#" style="display: flex; align-items: center; gap: 10px; text-decoration: none; background: #FFFFFF; color: #1B2150; padding: 10px 18px; border-radius: 10px">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1B2150" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"></rect><path d="M11 18h2"></path></svg>
+            <span style="display: flex; flex-direction: column; line-height: 1.15"><span style="font-size: 11px; font-weight: 600">DOWNLOAD ON THE</span><span style="font-size: 17px; font-weight: 800">App Store</span></span>
+          </a>
+          <div style="display: flex; align-items: center; gap: 10px">
+            <div aria-label="QR code placeholder" role="img" style="width: 64px; height: 64px; background: #FFFFFF; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #6A6F88; font-size: 10px; font-weight: 700; text-align: center">[QR]</div>
+            <span style="font-size: 13px; color: #C8CCE0; line-height: 1.4">Scan to install<br>Android 8.0+ · iOS 14+</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- phone mockup -->
+      <div aria-hidden="true" style="flex: 1 1 280px; display: flex; justify-content: center">
+        <div style="width: 270px; height: 540px; background: #0E1233; border-radius: 40px; padding: 12px; box-sizing: border-box; border: 2px solid #3A4280">
+          <div style="width: 100%; height: 100%; background: #EEF0F5; border-radius: 30px; overflow: hidden; display: flex; flex-direction: column">
+            <div style="background: #1B2150; padding: 26px 16px 14px; display: flex; flex-direction: column; gap: 10px">
+              <span style="font-family: Montserrat, sans-serif; font-weight: 800; font-size: 18px; color: #FFFFFF">Build<span style="color: #C9A23A">BOM</span></span>
+              <span style="background: #FFFFFF; border-radius: 8px; padding: 8px 10px; font-size: 12px; color: #6A6F88">Search materials…</span>
+            </div>
+            <div style="padding: 14px; display: flex; flex-direction: column; gap: 10px">
+              <div style="background: #1B2150; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 4px">
+                <span style="font-size: 11px; color: #C9A23A; font-weight: 700; letter-spacing: 0.5px">OUT FOR DELIVERY</span>
+                <span style="font-size: 12px; color: #D6D9EA">Your delivery code</span>
+                <span style="font-family: Montserrat, sans-serif; font-size: 26px; font-weight: 800; color: #FFFFFF; letter-spacing: 4px">482 913</span>
+              </div>
+              <div style="background: #FFFFFF; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+                <span style="font-size: 13px; font-weight: 700; color: #1B2150">Ground floor slab</span>
+                <span style="font-size: 11.5px; color: #4A4F6A">3 new estimates · compare now</span>
+                <div style="display: flex; gap: 4px"><span style="flex: 1; height: 6px; border-radius: 3px; background: #C9A23A"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #C9A23A"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #C9A23A"></span><span style="flex: 1; height: 6px; border-radius: 3px; background: #D5D9E8"></span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+                <div style="background: #FFFFFF; border-radius: 10px; height: 74px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; font-weight: 600; color: #1C1F33"><svg width="26" height="26" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="2.5" stroke-linejoin="round"><path d="M12 10h24l3 6v24a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2V16z"></path></svg>Cement</div>
+                <div style="background: #FFFFFF; border-radius: 10px; height: 74px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; font-weight: 600; color: #1C1F33"><svg width="26" height="26" viewBox="0 0 48 48" fill="none" stroke="#8B1E2F" stroke-width="2.5" stroke-linejoin="round"><rect x="6" y="12" width="36" height="24" rx="1"></rect><path d="M6 24h36M24 12v12M15 24v12M33 24v12"></path></svg>Bricks</div>
+                <div style="background: #FFFFFF; border-radius: 10px; height: 74px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; font-weight: 600; color: #1C1F33"><svg width="26" height="26" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="3" stroke-linecap="round"><path d="M8 34L34 8M14 40L40 14"></path></svg>Steel</div>
+                <div style="background: #FFFFFF; border-radius: 10px; height: 74px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; font-weight: 600; color: #1C1F33"><svg width="26" height="26" viewBox="0 0 48 48" fill="none" stroke="#7A5E14" stroke-width="2.5"><rect x="8" y="8" width="14" height="14"></rect><rect x="26" y="8" width="14" height="14"></rect><rect x="8" y="26" width="14" height="14"></rect><rect x="26" y="26" width="14" height="14"></rect></svg>Tiles</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About us + support ===== -->
+    <section aria-label="About us" style="background: #FFFFFF; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 24px">
+      <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+        <div style="flex: none; width: 64px; height: 64px; border-radius: 16px; background: #1B2150; display: flex; align-items: center; justify-content: center"><svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M12 34V18l12-7 12 7v16" stroke="#C9A23A" stroke-width="3.5" stroke-linejoin="round"></path><path d="M19 34v-9h10v9" stroke="#C9A23A" stroke-width="3.5" stroke-linejoin="round"></path></svg></div>
+        <div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 10px">
+          <h2 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 28px; color: #1B2150">About BuildBOM</h2>
+          <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #3A3F5C; max-width: 980px">BuildBOM is an online marketplace for construction materials, made for contractors, builders, architects and home owners. We connect you with KYC‑verified suppliers near your site, so one Bill of Materials brings back competing estimates instead of a dozen phone calls. Your payment stays protected with us until your delivery code confirms the goods have reached the site.</p>
+        </div>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+        <div style="background: #F3F4F9; border-radius: 12px; padding: 20px; display: flex; gap: 14px; align-items: center">
+          <span style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: #1B2150; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.8px; color: #8B1E2F">SUPPORT HOURS</span><span style="font-size: 18px; font-weight: 800; color: #1B2150">6 days · 12 hrs support</span><span style="font-size: 14px; color: #4A4F6A">Mon – Sat, 8 AM – 8 PM IST</span></span>
+        </div>
+        <div style="background: #F3F4F9; border-radius: 12px; padding: 20px; display: flex; gap: 14px; align-items: center">
+          <span style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: #1B2150; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.8px; color: #8B1E2F">PHONE NO.</span><a href="#" style="font-size: 18px; font-weight: 800; color: #1B2150; text-decoration: none">+91 [support number]</a><span style="font-size: 14px; color: #4A4F6A">Orders, payments and delivery help</span></span>
+        </div>
+        <div style="background: #F3F4F9; border-radius: 12px; padding: 20px; display: flex; gap: 14px; align-items: center">
+          <span style="flex: none; width: 52px; height: 52px; border-radius: 50%; background: #1B2150; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C9A23A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M2 7l10 6 10-6"></path></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.8px; color: #8B1E2F">EMAIL</span><a href="#" style="font-size: 18px; font-weight: 800; color: #1B2150; text-decoration: none">support@[domain].in</a><span style="font-size: 14px; color: #4A4F6A">Replies within the support hours</span></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <a href="#" style="display: block; text-align: center; background: #2E3670; color: #FFFFFF; text-decoration: none; font-size: 13px; padding: 14px">Back to top</a>
+    <div style="background: #1B2150; color: #FFFFFF">
+      <div style="max-width: 1100px; margin: 0 auto; padding: 40px 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 28px">
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <span style="font-weight: 700; font-size: 16px">Get to know us</span>
+          <a href="#" style="color: #D6D9EA; text-decoration: none; font-size: 14px">About BuildBOM</a>
+          <a href="how-it-works.html" style="color: #D6D9EA; text-decoration: none; font-size: 14px">How BOM estimates work</a>
+          <a href="#" style="color: #D6D9EA; text-decoration: none; font-size: 14px">Payment protection</a>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <span style="font-weight: 700; font-size: 16px">For suppliers</span>
+          <a href="#" style="color: #D6D9EA; text-decoration: none; font-size: 14px">Sell on BuildBOM</a>
+          <a href="#" style="color: #D6D9EA; text-decoration: none; font-size: 14px">Supplier KYC</a>
+          <a href="#" style="color: #D6D9EA; text-decoration: none; font-size: 14px">Download supplier app</a>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <span style="font-weight: 700; font-size: 16px">Let us help you</span>
+          <a href="#" style="color: #D6D9EA; text-decoration: none; font-size: 14px">Track an order</a>
+          <a href="#" style="color: #D6D9EA; text-decoration: none; font-size: 14px">Cancellations &amp; disputes</a>
+          <a href="#" style="color: #D6D9EA; text-decoration: none; font-size: 14px">Download customer app</a>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <span style="font-weight: 700; font-size: 16px">Policies</span>
+          <a href="#" style="color: #D6D9EA; text-decoration: none; font-size: 14px">Terms &amp; conditions</a>
+          <a href="#" style="color: #D6D9EA; text-decoration: none; font-size: 14px">Privacy</a>
+          <a href="#" style="color: #D6D9EA; text-decoration: none; font-size: 14px">Delivery‑code policy</a>
+        </div>
+      </div>
+      <div style="border-top: 1px solid #343C78; padding: 18px 16px; text-align: center; font-size: 12px; color: #B6BAD3">BuildBOM (working name) · Concept by Pixel Studios for Mahalakshmi Tech Campus</div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

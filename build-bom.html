@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BuildBOM – build your Bill of Materials</title>
+<meta name="description" content="Build your Bill of Materials: add products, quantities, units and delivery details, then send it to verified suppliers.">
+<meta name="theme-color" content="#1B2150">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EEF0F5}
+a{color:#1B2150}a:hover{color:#8B1E2F}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1C1F33; background: #EEF0F5; min-height: 100vh">
+
+  <!-- ===== Header ===== -->
+  <header style="background: #1B2150; color: #FFFFFF">
+    <div style="max-width: 1500px; margin: 0 auto; padding: 10px 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+      <a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF; padding: 6px 8px; border-radius: 6px">
+        <svg width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="10" fill="#C9A23A"></rect><path d="M12 34V18l12-7 12 7v16" stroke="#1B2150" stroke-width="3.5" stroke-linejoin="round"></path><path d="M19 34v-9h10v9" stroke="#1B2150" stroke-width="3.5" stroke-linejoin="round"></path></svg>
+        <span style="font-family: Montserrat, sans-serif; font-weight: 800; font-size: 24px; letter-spacing: -0.3px">Build<span style="color: #C9A23A">BOM</span></span>
+      </a>
+      <form role="search" style="flex: 999 1 360px; display: flex; min-width: 0; height: 42px; border-radius: 8px; overflow: hidden; background: #FFFFFF">
+        <input type="search" aria-label="Search products" placeholder="Search cement, TMT bars, tiles, pipes…" style="flex: 1; min-width: 0; border: 0; padding: 0 14px; font: 400 15px Inter, sans-serif; color: #1C1F33; outline: none">
+        <button type="submit" aria-label="Search" style="width: 52px; border: 0; background: #C9A23A; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B2150" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg></button>
+      </form>
+      <div style="display: flex; align-items: center; gap: 4px; flex-wrap: wrap">
+        <a href="#" style="text-decoration: none; color: #FFFFFF; padding: 6px 10px; display: flex; flex-direction: column; line-height: 1.2"><span style="font-size: 12px; color: #C8CCE0">Hello, Ramesh</span><span style="font-size: 14px; font-weight: 700">Account &amp; KYC</span></a>
+        <a href="#" style="text-decoration: none; color: #FFFFFF; padding: 6px 10px; display: flex; flex-direction: column; line-height: 1.2"><span style="font-size: 12px; color: #C8CCE0">My BOMs</span><span style="font-size: 14px; font-weight: 700">&amp; Estimates</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main style="max-width: 1500px; margin: 0 auto; padding: 20px 16px 40px; display: flex; flex-direction: column; gap: 20px">
+
+    <!-- ===== Title + steps ===== -->
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <nav aria-label="Breadcrumb" style="font-size: 13px; color: #4A4F6A"><a href="index.html">Home</a> › <a href="#">My BOMs</a> › New BOM</nav>
+        <h1 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 32px; color: #1B2150">Build your Bill of Materials</h1>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+          <label for="bomname" style="font-size: 13px; font-weight: 600; color: #4A4F6A">BOM name</label>
+          <input id="bomname" type="text" value="Ground floor slab – [Project name]" style="height: 38px; min-width: 300px; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 12px; font: 600 15px Inter, sans-serif; color: #1C1F33; background: #FFFFFF">
+          <span style="font-size: 12px; color: #4A4F6A">Draft · saved automatically</span>
+        </div>
+      </div>
+      <ol aria-label="Steps" style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px">
+        <li style="display: flex; align-items: center; gap: 8px; background: #1B2150; color: #FFFFFF; padding: 8px 14px; border-radius: 20px; font-size: 13px; font-weight: 700"><span style="width: 22px; height: 22px; border-radius: 50%; background: #C9A23A; color: #1B2150; display: flex; align-items: center; justify-content: center; font-size: 12px">1</span>Products &amp; quantities</li>
+        <li style="display: flex; align-items: center; gap: 8px; background: #1B2150; color: #FFFFFF; padding: 8px 14px; border-radius: 20px; font-size: 13px; font-weight: 700"><span style="width: 22px; height: 22px; border-radius: 50%; background: #C9A23A; color: #1B2150; display: flex; align-items: center; justify-content: center; font-size: 12px">2</span>Delivery details</li>
+        <li style="display: flex; align-items: center; gap: 8px; background: #FFFFFF; color: #4A4F6A; padding: 8px 14px; border-radius: 20px; font-size: 13px; font-weight: 600; border: 1px solid #C8CCE0"><span style="width: 22px; height: 22px; border-radius: 50%; background: #E6E8F0; color: #4A4F6A; display: flex; align-items: center; justify-content: center; font-size: 12px">3</span>Send to suppliers</li>
+      </ol>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+
+      <!-- ===== Left column ===== -->
+      <div style="flex: 999 1 760px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+
+        <!-- Add products -->
+        <section style="background: #FFFFFF; border-radius: 10px; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+          <h2 style="margin: 0; font-size: 18px; font-weight: 700; color: #1C1F33">1. Add products</h2>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px">
+            <div style="flex: 999 1 360px; display: flex; align-items: center; gap: 8px; height: 46px; border: 2px solid #1B2150; border-radius: 8px; padding: 0 12px; background: #FFFFFF">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B2150" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+              <input type="search" aria-label="Find a product to add" value="waterproofing" style="flex: 1; min-width: 0; border: 0; outline: none; font: 400 15px Inter, sans-serif; color: #1C1F33">
+            </div>
+            <a href="#" style="flex: 1 1 auto; display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; border: 1.5px solid #1B2150; color: #1B2150; font-weight: 700; font-size: 14px; padding: 0 16px; height: 46px; border-radius: 8px; box-sizing: border-box">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1B2150" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"></path></svg>Upload BOQ (Excel / CSV)
+            </a>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+            <span style="font-size: 13px; color: #4A4F6A">Quick add:</span>
+            <button type="button" style="border: 1px solid #C8CCE0; background: #F6F7FB; color: #1C1F33; font: 500 13px Inter, sans-serif; padding: 7px 12px; border-radius: 16px; cursor: pointer">+ PPC cement</button>
+            <button type="button" style="border: 1px solid #C8CCE0; background: #F6F7FB; color: #1C1F33; font: 500 13px Inter, sans-serif; padding: 7px 12px; border-radius: 16px; cursor: pointer">+ Clay bricks</button>
+            <button type="button" style="border: 1px solid #C8CCE0; background: #F6F7FB; color: #1C1F33; font: 500 13px Inter, sans-serif; padding: 7px 12px; border-radius: 16px; cursor: pointer">+ Cover blocks</button>
+            <button type="button" style="border: 1px solid #C8CCE0; background: #F6F7FB; color: #1C1F33; font: 500 13px Inter, sans-serif; padding: 7px 12px; border-radius: 16px; cursor: pointer">+ Shuttering plywood</button>
+            <button type="button" style="border: 1px solid #C8CCE0; background: #F6F7FB; color: #1C1F33; font: 500 13px Inter, sans-serif; padding: 7px 12px; border-radius: 16px; cursor: pointer">+ Curing compound</button>
+          </div>
+        </section>
+
+        <!-- BOM lines -->
+        <section style="background: #FFFFFF; border-radius: 10px; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+          <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px">
+            <h2 style="margin: 0; font-size: 18px; font-weight: 700; color: #1C1F33">2. Quantities &amp; units <span style="font-weight: 500; color: #4A4F6A; font-size: 14px">· 8 lines</span></h2>
+            <span style="display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; color: #4A4F6A">
+              <span style="display: flex; align-items: center; gap: 5px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #1F7A5E"></span>3+ suppliers</span>
+              <span style="display: flex; align-items: center; gap: 5px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #B07A00"></span>1–2 suppliers</span>
+              <span style="display: flex; align-items: center; gap: 5px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #8B1E2F"></span>none nearby</span>
+            </span>
+          </div>
+
+          <div style="overflow-x: auto; border: 1px solid #E1E4EE; border-radius: 8px">
+            <table style="width: 100%; min-width: 860px; border-collapse: collapse; font-size: 14px">
+              <thead>
+                <tr style="background: #F3F4F9; text-align: left">
+                  <th scope="col" style="padding: 10px; font-size: 12px; color: #4A4F6A; font-weight: 700; width: 28px">#</th>
+                  <th scope="col" style="padding: 10px; font-size: 12px; color: #4A4F6A; font-weight: 700">Product</th>
+                  <th scope="col" style="padding: 10px; font-size: 12px; color: #4A4F6A; font-weight: 700; width: 100px">Quantity</th>
+                  <th scope="col" style="padding: 10px; font-size: 12px; color: #4A4F6A; font-weight: 700; width: 150px">Unit (UOM)</th>
+                  <th scope="col" style="padding: 10px; font-size: 12px; color: #4A4F6A; font-weight: 700; width: 160px">Suppliers within 10 km</th>
+                  <th scope="col" style="padding: 10px; font-size: 12px; color: #4A4F6A; font-weight: 700; width: 110px">Avg. delivery</th>
+                  <th scope="col" style="padding: 10px; width: 44px"><span style="position: absolute; left: -9999px">Remove</span></th>
+                </tr>
+              </thead>
+              <tbody>
+
+                <tr style="border-top: 1px solid #E1E4EE">
+                  <td style="padding: 12px 10px; color: #6A6F88; font-size: 13px">1</td>
+                  <td style="padding: 12px 10px"><div style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 44px; height: 44px; border-radius: 8px; background: #EEF0F7; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10h24l3 6v24a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2V16z"></path><path d="M9 16h30M17 25h14"></path></svg></span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600">OPC 53 Grade Cement</span><span style="font-size: 12px; color: #4A4F6A">IS 269 · any brand</span></span></div></td>
+                  <td style="padding: 12px 10px"><input type="number" aria-label="Quantity, line 1" value="120" style="width: 84px; height: 40px; box-sizing: border-box; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 10px; font: 600 14px Inter, sans-serif"></td>
+                  <td style="padding: 12px 10px"><select aria-label="Unit, line 1" style="width: 130px; height: 40px; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 8px; font: 500 14px Inter, sans-serif; background: #FFFFFF"><option>bag (50 kg)</option><option>tonne</option></select><div style="font-size: 11.5px; color: #4A4F6A; margin-top: 4px">= 6 tonne</div></td>
+                  <td style="padding: 12px 10px"><span style="display: inline-flex; align-items: center; gap: 6px; background: #E3F1EC; color: #1F5E4E; font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #1F7A5E"></span>14 suppliers</span></td>
+                  <td style="padding: 12px 10px; font-weight: 600">~2 days</td>
+                  <td style="padding: 12px 10px"><button type="button" aria-label="Remove line 1" style="width: 36px; height: 36px; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6A6F88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg></button></td>
+                </tr>
+
+                <tr style="border-top: 1px solid #E1E4EE">
+                  <td style="padding: 12px 10px; color: #6A6F88; font-size: 13px">2</td>
+                  <td style="padding: 12px 10px"><div style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 44px; height: 44px; border-radius: 8px; background: #EEF0F7; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M8 34L34 8M14 40L40 14M20 44L44 20"></path></svg></span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600">Fe 550D TMT Bars, 12 mm</span><span style="font-size: 12px; color: #4A4F6A">IS 1786 · 12 m length</span></span></div></td>
+                  <td style="padding: 12px 10px"><input type="number" aria-label="Quantity, line 2" value="2.5" style="width: 84px; height: 40px; box-sizing: border-box; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 10px; font: 600 14px Inter, sans-serif"></td>
+                  <td style="padding: 12px 10px"><select aria-label="Unit, line 2" style="width: 130px; height: 40px; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 8px; font: 500 14px Inter, sans-serif; background: #FFFFFF"><option>tonne</option><option>kg</option><option>nos (bars)</option></select></td>
+                  <td style="padding: 12px 10px"><span style="display: inline-flex; align-items: center; gap: 6px; background: #E3F1EC; color: #1F5E4E; font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #1F7A5E"></span>9 suppliers</span></td>
+                  <td style="padding: 12px 10px; font-weight: 600">~3 days</td>
+                  <td style="padding: 12px 10px"><button type="button" aria-label="Remove line 2" style="width: 36px; height: 36px; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6A6F88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg></button></td>
+                </tr>
+
+                <tr style="border-top: 1px solid #E1E4EE">
+                  <td style="padding: 12px 10px; color: #6A6F88; font-size: 13px">3</td>
+                  <td style="padding: 12px 10px"><div style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 44px; height: 44px; border-radius: 8px; background: #EEF0F7; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M8 34L34 8M14 40L40 14M20 44L44 20"></path></svg></span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600">Fe 550D TMT Bars, 8 mm</span><span style="font-size: 12px; color: #4A4F6A">IS 1786 · for stirrups</span></span></div></td>
+                  <td style="padding: 12px 10px"><input type="number" aria-label="Quantity, line 3" value="0.8" style="width: 84px; height: 40px; box-sizing: border-box; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 10px; font: 600 14px Inter, sans-serif"></td>
+                  <td style="padding: 12px 10px"><select aria-label="Unit, line 3" style="width: 130px; height: 40px; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 8px; font: 500 14px Inter, sans-serif; background: #FFFFFF"><option>tonne</option><option>kg</option><option>nos (bars)</option></select></td>
+                  <td style="padding: 12px 10px"><span style="display: inline-flex; align-items: center; gap: 6px; background: #E3F1EC; color: #1F5E4E; font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #1F7A5E"></span>9 suppliers</span></td>
+                  <td style="padding: 12px 10px; font-weight: 600">~3 days</td>
+                  <td style="padding: 12px 10px"><button type="button" aria-label="Remove line 3" style="width: 36px; height: 36px; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6A6F88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg></button></td>
+                </tr>
+
+                <tr style="border-top: 1px solid #E1E4EE">
+                  <td style="padding: 12px 10px; color: #6A6F88; font-size: 13px">4</td>
+                  <td style="padding: 12px 10px"><div style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 44px; height: 44px; border-radius: 8px; background: #EEF0F7; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M4 38c6-10 12-18 20-18s14 8 20 18z"></path></svg></span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600">M‑Sand for concrete</span><span style="font-size: 12px; color: #4A4F6A">Zone II · washed</span></span></div></td>
+                  <td style="padding: 12px 10px"><input type="number" aria-label="Quantity, line 4" value="18" style="width: 84px; height: 40px; box-sizing: border-box; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 10px; font: 600 14px Inter, sans-serif"></td>
+                  <td style="padding: 12px 10px"><select aria-label="Unit, line 4" style="width: 130px; height: 40px; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 8px; font: 500 14px Inter, sans-serif; background: #FFFFFF"><option>tonne</option><option>cft</option><option>m³</option><option>truck load</option></select></td>
+                  <td style="padding: 12px 10px"><span style="display: inline-flex; align-items: center; gap: 6px; background: #E3F1EC; color: #1F5E4E; font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #1F7A5E"></span>6 suppliers</span></td>
+                  <td style="padding: 12px 10px; font-weight: 600">~1 day</td>
+                  <td style="padding: 12px 10px"><button type="button" aria-label="Remove line 4" style="width: 36px; height: 36px; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6A6F88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg></button></td>
+                </tr>
+
+                <tr style="border-top: 1px solid #E1E4EE">
+                  <td style="padding: 12px 10px; color: #6A6F88; font-size: 13px">5</td>
+                  <td style="padding: 12px 10px"><div style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 44px; height: 44px; border-radius: 8px; background: #EEF0F7; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="2.4" aria-hidden="true"><circle cx="14" cy="32" r="6"></circle><circle cx="28" cy="34" r="5"></circle><circle cx="36" cy="25" r="5"></circle><circle cx="22" cy="21" r="5"></circle></svg></span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600">20 mm Coarse Aggregate (Jelly)</span><span style="font-size: 12px; color: #4A4F6A">Crushed blue metal</span></span></div></td>
+                  <td style="padding: 12px 10px"><input type="number" aria-label="Quantity, line 5" value="22" style="width: 84px; height: 40px; box-sizing: border-box; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 10px; font: 600 14px Inter, sans-serif"></td>
+                  <td style="padding: 12px 10px"><select aria-label="Unit, line 5" style="width: 130px; height: 40px; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 8px; font: 500 14px Inter, sans-serif; background: #FFFFFF"><option>tonne</option><option>cft</option><option>m³</option><option>truck load</option></select></td>
+                  <td style="padding: 12px 10px"><span style="display: inline-flex; align-items: center; gap: 6px; background: #E3F1EC; color: #1F5E4E; font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #1F7A5E"></span>5 suppliers</span></td>
+                  <td style="padding: 12px 10px; font-weight: 600">~1 day</td>
+                  <td style="padding: 12px 10px"><button type="button" aria-label="Remove line 5" style="width: 36px; height: 36px; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6A6F88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg></button></td>
+                </tr>
+
+                <tr style="border-top: 1px solid #E1E4EE">
+                  <td style="padding: 12px 10px; color: #6A6F88; font-size: 13px">6</td>
+                  <td style="padding: 12px 10px"><div style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 44px; height: 44px; border-radius: 8px; background: #EEF0F7; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 48 48" fill="none" stroke="#1B2150" stroke-width="2.4" aria-hidden="true"><ellipse cx="24" cy="24" rx="16" ry="10"></ellipse><ellipse cx="24" cy="24" rx="9" ry="5"></ellipse></svg></span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600">Binding Wire, 18 gauge</span><span style="font-size: 12px; color: #4A4F6A">Annealed GI</span></span></div></td>
+                  <td style="padding: 12px 10px"><input type="number" aria-label="Quantity, line 6" value="25" style="width: 84px; height: 40px; box-sizing: border-box; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 10px; font: 600 14px Inter, sans-serif"></td>
+                  <td style="padding: 12px 10px"><select aria-label="Unit, line 6" style="width: 130px; height: 40px; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 8px; font: 500 14px Inter, sans-serif; background: #FFFFFF"><option>kg</option><option>coil (25 kg)</option></select></td>
+                  <td style="padding: 12px 10px"><span style="display: inline-flex; align-items: center; gap: 6px; background: #E3F1EC; color: #1F5E4E; font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #1F7A5E"></span>11 suppliers</span></td>
+                  <td style="padding: 12px 10px; font-weight: 600">~2 days</td>
+                  <td style="padding: 12px 10px"><button type="button" aria-label="Remove line 6" style="width: 36px; height: 36px; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6A6F88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg></button></td>
+                </tr>
+
+                <tr style="border-top: 1px solid #E1E4EE">
+                  <td style="padding: 12px 10px; color: #6A6F88; font-size: 13px">7</td>
+                  <td style="padding: 12px 10px"><div style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 44px; height: 44px; border-radius: 8px; background: #F4EEF0; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 48 48" fill="none" stroke="#8B1E2F" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M8 18l16-8 16 8v16l-16 8-16-8z"></path><path d="M8 18l16 8 16-8M24 26v16"></path></svg></span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600">AAC Blocks 600 × 200 × 150 mm</span><span style="font-size: 12px; color: #4A4F6A">For parapet walls</span></span></div></td>
+                  <td style="padding: 12px 10px"><input type="number" aria-label="Quantity, line 7" value="14" style="width: 84px; height: 40px; box-sizing: border-box; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 10px; font: 600 14px Inter, sans-serif"></td>
+                  <td style="padding: 12px 10px"><select aria-label="Unit, line 7" style="width: 130px; height: 40px; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 8px; font: 500 14px Inter, sans-serif; background: #FFFFFF"><option>m³</option><option>nos</option></select></td>
+                  <td style="padding: 12px 10px"><span style="display: inline-flex; align-items: center; gap: 6px; background: #FBF1DD; color: #6E4A00; font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #B07A00"></span>2 suppliers</span><div style="font-size: 11.5px; color: #6E4A00; margin-top: 4px">Limited choice</div></td>
+                  <td style="padding: 12px 10px; font-weight: 600">~6 days</td>
+                  <td style="padding: 12px 10px"><button type="button" aria-label="Remove line 7" style="width: 36px; height: 36px; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6A6F88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg></button></td>
+                </tr>
+
+                <tr style="border-top: 1px solid #E1E4EE; background: #FCF6F7">
+                  <td style="padding: 12px 10px; color: #6A6F88; font-size: 13px">8</td>
+                  <td style="padding: 12px 10px"><div style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 44px; height: 44px; border-radius: 8px; background: #F6F1E3; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 48 48" fill="none" stroke="#7A5E14" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 12h20v30H14z"></path><path d="M18 12V8h8v4M14 20h20"></path></svg></span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600">Integral Waterproofing Compound</span><span style="font-size: 12px; color: #4A4F6A">Liquid admixture for concrete</span></span></div></td>
+                  <td style="padding: 12px 10px"><input type="number" aria-label="Quantity, line 8" value="40" style="width: 84px; height: 40px; box-sizing: border-box; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 10px; font: 600 14px Inter, sans-serif"></td>
+                  <td style="padding: 12px 10px"><select aria-label="Unit, line 8" style="width: 130px; height: 40px; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 8px; font: 500 14px Inter, sans-serif; background: #FFFFFF"><option>litre</option><option>can (20 L)</option></select></td>
+                  <td style="padding: 12px 10px"><span style="display: inline-flex; align-items: center; gap: 6px; background: #F7E3E6; color: #8B1E2F; font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #8B1E2F"></span>None nearby</span></td>
+                  <td style="padding: 12px 10px; font-weight: 600; color: #6A6F88">—</td>
+                  <td style="padding: 12px 10px"><button type="button" aria-label="Remove line 8" style="width: 36px; height: 36px; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6A6F88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg></button></td>
+                </tr>
+                <tr style="background: #FCF6F7">
+                  <td></td>
+                  <td colspan="6" style="padding: 0 10px 12px">
+                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 13px; color: #6B1726">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8B1E2F" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v6M12 16.5v.5"></path></svg>
+                      No supplier within 10 km lists this product.
+                      <a href="#" style="font-weight: 700">Search within 25 km (3 suppliers)</a>
+                      <a href="#" style="font-weight: 700">Keep line, ask admin to source</a>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px; background: #F3F4F9; border-radius: 8px; padding: 12px 14px; font-size: 13px; color: #3A3F5C; line-height: 1.5">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1B2150" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 1px"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v6M12 7.5v.5"></path></svg>
+            <span style="flex: 1 1 400px"><strong>Suppliers</strong> = KYC‑verified suppliers who list the product and deliver to your site. <strong>Avg. delivery</strong> = average days from confirmed order to delivery for that product near you. Both are indicative; each estimate states its own date.</span>
+          </div>
+        </section>
+
+        <!-- Delivery -->
+        <section style="background: #FFFFFF; border-radius: 10px; padding: 20px; display: flex; flex-direction: column; gap: 18px">
+          <h2 style="margin: 0; font-size: 18px; font-weight: 700; color: #1C1F33">3. Delivery details</h2>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
+
+            <!-- location -->
+            <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+              <legend style="font-size: 14px; font-weight: 700; color: #1B2150; margin-bottom: 10px">Delivery location</legend>
+              <label style="display: flex; gap: 10px; align-items: flex-start; border: 2px solid #1B2150; background: #F5F6FB; border-radius: 8px; padding: 12px; cursor: pointer">
+                <input type="radio" name="site" checked="" style="margin-top: 3px; accent-color: #1B2150; width: 18px; height: 18px">
+                <span style="display: flex; flex-direction: column; gap: 3px">
+                  <span style="font-weight: 700">Chrompet site</span>
+                  <span style="font-size: 13px; color: #4A4F6A; line-height: 1.45">Plot 14, [Street name], Chrompet, Chennai 600044</span>
+                </span>
+              </label>
+              <label style="display: flex; gap: 10px; align-items: flex-start; border: 1px solid #C8CCE0; border-radius: 8px; padding: 12px; cursor: pointer">
+                <input type="radio" name="site" style="margin-top: 3px; accent-color: #1B2150; width: 18px; height: 18px">
+                <span style="display: flex; flex-direction: column; gap: 3px">
+                  <span style="font-weight: 700">Tambaram villa project</span>
+                  <span style="font-size: 13px; color: #4A4F6A; line-height: 1.45">[Address], Tambaram, Chennai 600045</span>
+                </span>
+              </label>
+              <a href="#" style="font-size: 14px; font-weight: 700">+ Add a new site (drop a pin on the map)</a>
+              <div aria-hidden="true" style="position: relative; height: 170px; border-radius: 8px; overflow: hidden; background: #E4E8F1">
+                <svg width="100%" height="100%" viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                  <rect width="400" height="170" fill="#E4E8F1"></rect>
+                  <rect x="20" y="16" width="90" height="56" rx="4" fill="#D6DCEA"></rect><rect x="250" y="100" width="120" height="50" rx="4" fill="#D6DCEA"></rect><rect x="140" y="110" width="70" height="44" rx="4" fill="#D3E5D9"></rect>
+                  <path d="M0 92H400M150 0V170M300 0V170M0 30C120 40 260 60 400 20" stroke="#FFFFFF" stroke-width="10" fill="none"></path>
+                  <path d="M0 92H400" stroke="#F3D98A" stroke-width="4" fill="none"></path>
+                  <circle cx="226" cy="80" r="26" fill="#8B1E2F" fill-opacity="0.12"></circle>
+                  <path d="M226 82s-12-11-12-20a12 12 0 0 1 24 0c0 9-12 20-12 20z" fill="#8B1E2F"></path><circle cx="226" cy="62" r="4.5" fill="#FFFFFF"></circle>
+                </svg>
+                <span style="position: absolute; left: 10px; bottom: 10px; background: #FFFFFF; color: #1C1F33; font-size: 12px; font-weight: 600; padding: 4px 8px; border-radius: 4px">Map preview · pin at site gate</span>
+              </div>
+            </fieldset>
+
+            <!-- date + contact -->
+            <div style="display: flex; flex-direction: column; gap: 16px">
+              <div style="display: flex; flex-direction: column; gap: 8px">
+                <label for="ddate" style="font-size: 14px; font-weight: 700; color: #1B2150">Expected delivery date</label>
+                <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+                  <input id="ddate" type="date" value="2026-12-12" style="height: 42px; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 10px; font: 600 14px Inter, sans-serif; color: #1C1F33">
+                  <label for="dslot" style="position: absolute; left: -9999px">Time window</label>
+                  <select id="dslot" style="height: 42px; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 8px; font: 500 14px Inter, sans-serif; background: #FFFFFF"><option>8 AM – 12 PM</option><option>12 PM – 4 PM</option><option>4 PM – 7 PM</option></select>
+                </div>
+                <label style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #3A3F5C"><input type="checkbox" checked="" style="accent-color: #1B2150; width: 16px; height: 16px">Flexible by ±2 days</label>
+                <div style="display: flex; gap: 8px; align-items: flex-start; background: #F6F1E3; color: #5E4810; border-radius: 8px; padding: 10px 12px; font-size: 13px; line-height: 1.45">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7A5E14" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 2px"><rect x="4" y="5" width="16" height="15" rx="2"></rect><path d="M4 10h16M9 3v4M15 3v4"></path></svg>
+                  <span>Earliest realistic date for the whole BOM is <strong>8 Dec</strong>: AAC blocks take ~6 days. Other lines can arrive in 1–3 days.</span>
+                </div>
+              </div>
+
+              <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px">
+                <legend style="font-size: 14px; font-weight: 700; color: #1B2150; margin-bottom: 8px">Delivery schedule</legend>
+                <label style="display: flex; align-items: center; gap: 8px; font-size: 14px"><input type="radio" name="sched" checked="" style="accent-color: #1B2150; width: 16px; height: 16px">All lines together on one date</label>
+                <label style="display: flex; align-items: center; gap: 8px; font-size: 14px"><input type="radio" name="sched" style="accent-color: #1B2150; width: 16px; height: 16px">Staggered: set a date per line</label>
+              </fieldset>
+
+              <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+                <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #3A3F5C">Site contact name<input type="text" value="Ramesh K (site engineer)" style="height: 40px; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 10px; font: 500 14px Inter, sans-serif; color: #1C1F33"></label>
+                <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #3A3F5C">Contact phone<input type="tel" value="+91 [phone number]" style="height: 40px; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 10px; font: 500 14px Inter, sans-serif; color: #1C1F33"></label>
+              </div>
+            </div>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
+            <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px">
+              <legend style="font-size: 14px; font-weight: 700; color: #1B2150; margin-bottom: 8px">Site access &amp; unloading</legend>
+              <label for="veh" style="font-size: 13px; font-weight: 600; color: #3A3F5C">Largest vehicle that can reach the site</label>
+              <select id="veh" style="height: 40px; border: 1px solid #C8CCE0; border-radius: 6px; padding: 0 8px; font: 500 14px Inter, sans-serif; background: #FFFFFF; max-width: 320px"><option>6‑wheeler truck</option><option>10‑wheeler truck</option><option>Mini truck / tempo</option><option>Tractor trailer</option></select>
+              <label style="display: flex; align-items: center; gap: 8px; font-size: 14px"><input type="checkbox" checked="" style="accent-color: #1B2150; width: 16px; height: 16px">Supplier to arrange unloading labour</label>
+              <label style="display: flex; align-items: center; gap: 8px; font-size: 14px"><input type="checkbox" style="accent-color: #1B2150; width: 16px; height: 16px">Material needs to be lifted to an upper floor</label>
+              <label style="display: flex; align-items: center; gap: 8px; font-size: 14px"><input type="checkbox" checked="" style="accent-color: #1B2150; width: 16px; height: 16px">Covered storage available for cement</label>
+            </fieldset>
+            <div style="display: flex; flex-direction: column; gap: 8px">
+              <label for="notes" style="font-size: 14px; font-weight: 700; color: #1B2150">Notes for suppliers</label>
+              <textarea id="notes" rows="4" style="border: 1px solid #C8CCE0; border-radius: 6px; padding: 10px; font: 400 14px Inter, sans-serif; color: #1C1F33; resize: vertical">Gate opens at 8 AM. Lane is narrow near the temple junction; call the site contact before arriving. Slab casting planned for 14 Dec.</textarea>
+              <a href="#" style="align-self: flex-start; display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B2150" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12l-8 8a5 5 0 0 1-7-7l9-9a3.5 3.5 0 0 1 5 5l-9 9a2 2 0 0 1-3-3l8-8"></path></svg>Attach drawings or BOQ (PDF, image, Excel)</a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ===== Right column: summary ===== -->
+      <aside style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <section style="background: #FFFFFF; border-radius: 10px; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+          <h2 style="margin: 0; font-size: 18px; font-weight: 700; color: #1C1F33">BOM summary</h2>
+          <dl style="margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: 14px">
+            <dt style="color: #4A4F6A">Lines</dt><dd style="margin: 0; font-weight: 600">8 products</dd>
+            <dt style="color: #4A4F6A">Deliver to</dt><dd style="margin: 0; font-weight: 600">Chrompet site, 600044</dd>
+            <dt style="color: #4A4F6A">Required by</dt><dd style="margin: 0; font-weight: 600">12 Dec 2026, 8 AM – 12 PM (±2 days)</dd>
+            <dt style="color: #4A4F6A">Schedule</dt><dd style="margin: 0; font-weight: 600">All lines together</dd>
+          </dl>
+
+          <div style="display: flex; flex-direction: column; gap: 8px">
+            <span style="font-size: 14px; font-weight: 700; color: #1B2150">Supplier coverage</span>
+            <div aria-hidden="true" style="display: flex; height: 12px; border-radius: 6px; overflow: hidden; gap: 2px">
+              <span style="flex: 6; background: #1F7A5E"></span><span style="flex: 1; background: #B07A00"></span><span style="flex: 1; background: #8B1E2F"></span>
+            </div>
+            <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #3A3F5C">
+              <li style="display: flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #1F7A5E"></span>6 lines with 3+ suppliers</li>
+              <li style="display: flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #B07A00"></span>1 line with limited choice</li>
+              <li style="display: flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #8B1E2F"></span>1 line with no supplier nearby</li>
+            </ul>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+            <div style="background: #F3F4F9; border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 4px">
+              <span style="font-family: Montserrat, sans-serif; font-weight: 800; font-size: 26px; color: #1B2150">17</span>
+              <span style="font-size: 12.5px; color: #4A4F6A; line-height: 1.35">suppliers will receive this BOM</span>
+            </div>
+            <div style="background: #F3F4F9; border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 4px">
+              <span style="font-family: Montserrat, sans-serif; font-weight: 800; font-size: 26px; color: #1B2150">~6 days</span>
+              <span style="font-size: 12.5px; color: #4A4F6A; line-height: 1.35">avg. delivery for the full BOM</span>
+            </div>
+          </div>
+
+          <a href="#" style="text-align: center; text-decoration: none; background: #C9A23A; color: #1B2150; font-weight: 800; font-size: 16px; padding: 14px; border-radius: 8px">Send BOM to suppliers</a>
+          <a href="#" style="text-align: center; text-decoration: none; background: #FFFFFF; color: #1B2150; font-weight: 700; font-size: 15px; padding: 12px; border-radius: 8px; border: 1.5px solid #1B2150">Save draft</a>
+          <div style="display: flex; gap: 10px; align-items: flex-start; font-size: 13px; color: #3A3F5C; line-height: 1.45">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1B2150" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg>
+            <span>Nothing is charged now. You pay only after you confirm one estimate, and the money is held until you share the delivery code.</span>
+          </div>
+        </section>
+
+        <section style="background: #1B2150; color: #FFFFFF; border-radius: 10px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+          <h2 style="margin: 0; font-size: 16px; font-weight: 700; color: #FFFFFF">What happens next</h2>
+          <ol style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; color: #D6D9EA; line-height: 1.45">
+            <li>Matching suppliers get an SMS / WhatsApp alert.</li>
+            <li>Estimates land in your BOM inbox as they arrive.</li>
+            <li>Compare by total, delivery date and rating, then confirm one.</li>
+          </ol>
+        </section>
+      </aside>
+    </div>
+  </main>
+</div>
+</body>
+</html>
